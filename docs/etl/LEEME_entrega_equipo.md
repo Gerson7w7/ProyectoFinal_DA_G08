@@ -4,6 +4,11 @@ Dataset: vuelos de la BTS de enero de 2016 a septiembre de 2026 (2026 parcial), 
 referencias, zonas horarias, festivos y clima. Cifras y pruebas: `reporte_calidad_etl.md`.
 Columnas: `diccionario_vuelos_limpios.md`. Reglas y linaje: `resumen_transformaciones_etl.md`.
 
+## Descarga del dataset completo
+El dataset final (`vuelos_limpios`, ≈ 4.1 GB) no está en GitHub. Está en Drive: **[vuelos_limpios (Google Drive)](https://drive.google.com/drive/folders/1Z41M_DIOibXy6aneXgYjWjf1KjwVF9qE?usp=drive_link)**.
+Descarga la carpeta completa y colócala en `data/clean/vuelos_limpios/`, conservando las subcarpetas `anio=2016` … `anio=2026`.
+Para empezar sin descargarla puedes usar las muestras de `data/clean/muestra/`.
+
 ## Qué hay y dónde
 | Ruta | Contenido |
 |---|---|
