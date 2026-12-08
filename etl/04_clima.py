@@ -48,7 +48,7 @@ def main():
     SELECT * FROM read_csv('{DIR}/*.csv', union_by_name=true, all_varchar=true, header=true)""")
     cols = {r[0] for r in con.sql("DESCRIBE est").fetchall()}
     def num(c): return f'TRY_CAST("{c}" AS DOUBLE)' if c in cols else "NULL::DOUBLE"
-    def flag(*cs): return "(" + " OR ".join(f'coalesce("{c}" = \'1\', false)' for c in cs if c in cols) + ")" if any(c in cols for c in cs) else "false"
+    def flag(*cs): return "(" + " OR ".join(f'coalesce(trim("{c}") = \'1\', false)' for c in cs if c in cols) + ")" if any(c in cols for c in cs) else "false"
     con.sql(f"""
     CREATE OR REPLACE TABLE clima AS
     SELECT a.airport_id, a.codigo, a.estacion_ghcn AS estacion, a.dist_estacion_km,

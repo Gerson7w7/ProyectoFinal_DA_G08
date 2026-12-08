@@ -1,6 +1,6 @@
 # Resumen de transformaciones ETL — Grupo 8 (2016-2026)
 
-**Rol:** Data Engineering – Extracción y ETL · **Herramientas:** Python 3, DuckDB, Parquet · **Ejecución:** 2026-12-08T18:47:57+00:00
+**Rol:** Data Engineering – Extracción y ETL · **Herramientas:** Python 3, DuckDB, Parquet · **Ejecución:** 2026-12-08T22:41:08+00:00
 
 ## 1. Fuentes
 | Fuente | Contenido | Volumen | Acceso |
@@ -31,12 +31,12 @@ Todo el proceso es idempotente: se ejecuta con `python3 etl/run_etl.py` y produc
 ## 3. Conteos por paso
 | Paso | Tabla | Filas | Cuarentena acumulada | Segundos |
 |---|---|---|---|---|
-| 10_staging_tipado.sql | stg_vuelos | 69,560,964 | 0 | 16.2 |
-| 20_duplicados.sql | stg_dedup | 69,560,960 | 4 | 116.4 |
-| 30_validacion.sql | stg_valid | 69,560,947 | 17 | 36.2 |
-| 40_fechas_zonas_horarias.sql | stg_fechas | 69,560,947 | 17 | 32.0 |
-| 50_derivadas_integracion.sql | vuelos_limpios | 69,560,947 | 17 | 519.4 |
-| 60_publicar.sql | — | — | 17 | 434.3 |
+| 10_staging_tipado.sql | stg_vuelos | 69,560,964 | 0 | 19.0 |
+| 20_duplicados.sql | stg_dedup | 69,560,960 | 4 | 122.1 |
+| 30_validacion.sql | stg_valid | 69,560,947 | 17 | 34.6 |
+| 40_fechas_zonas_horarias.sql | stg_fechas | 69,560,947 | 17 | 26.5 |
+| 50_derivadas_integracion.sql | vuelos_limpios | 69,560,947 | 17 | 442.2 |
+| 60_publicar.sql | — | — | 17 | 395.3 |
 
 **Balance:** RAW 69,560,964 = CLEAN 69,560,947 + cuarentena 17.
 

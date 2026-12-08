@@ -1,6 +1,6 @@
 # Reporte de calidad del ETL — antes y después
 
-Ejecución: 2026-12-08T18:47:57+00:00
+Ejecución: 2026-12-08T22:41:08+00:00
 
 ## Antes (RAW, 69,560,964 filas, 129 meses)
 | Hallazgo | Registros | % |
