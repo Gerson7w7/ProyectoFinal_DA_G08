@@ -1,0 +1,20 @@
+id,prueba,registros_que_fallan,tolerancia,resultado,critica
+T01,Balance de filas: RAW = CLEAN + cuarentena,0,0,PASS,True
+T02,flight_id único y no nulo,0,0,PASS,True
+T03,"Clave natural única (fecha, aerolínea, vuelo, origen, destino, hora programada)",0,0,PASS,True
+T04,"Claves obligatorias sin nulos (fecha_id, airline_id, origen, destino)",0,0,PASS,True
+T05,Integridad: airline_id existe en ref_aerolineas,0,0,PASS,True
+T06,Integridad: aeropuertos de origen y destino existen en ref_aeropuertos,0,0,PASS,True
+T07,Integridad: fecha_id existe en ref_fechas,0,0,PASS,True
+T08,Fechas dentro del periodo 2016-01-01 a 2026-09-30,0,0,PASS,True
+T09,estado_vuelo y categoria_retraso sin nulos y en su dominio,0,0,PASS,True
+T10,retraso_15 coherente con retraso_llegada_min >= 15,0,0,PASS,True
+T11,retraso_total_min no negativo y nulo solo en cancelados/desviados,0,0,PASS,True
+T12,Cancelados con código de cancelación,0,0,PASS,True
+T13,Llegada programada UTC posterior a la salida programada UTC (o NULL por horario imposible marcado),0,0,PASS,True
+T14,Distancia positiva y duración programada positiva o nula,0,0,PASS,True
+T15,Hora local de llegada reconstruida coincide con la BTS (≤ 0.5 % de diferencias),2830,347804,PASS,False
+T16,Cobertura de clima en el origen ≥ 98 %,227241,1391218,PASS,False
+T17,Ningún mes pierde más del 2 % de sus filas,0,0,PASS,True
+T18,Sin duplicados exactos en CLEAN,0,0,PASS,True
+T19,Causas de retraso suman el retraso de llegada en vuelos retrasados (aviso),167,69560,PASS,False

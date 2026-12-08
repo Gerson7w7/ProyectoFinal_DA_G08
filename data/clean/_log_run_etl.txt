@@ -1,0 +1,40 @@
+
+=== 06_transformar.py ===
+10_staging_tipado.sql              stg_vuelos           69560964 cuarentena=0      16.2 s
+20_duplicados.sql                  stg_dedup            69560960 cuarentena=4      116.4 s
+30_validacion.sql                  stg_valid            69560947 cuarentena=17     36.2 s
+40_fechas_zonas_horarias.sql       stg_fechas           69560947 cuarentena=17     32.0 s
+50_derivadas_integracion.sql       vuelos_limpios       69560947 cuarentena=17     519.4 s
+60_publicar.sql                    -                             cuarentena=17     434.3 s
+--- 06_transformar.py: código 0 en 1156 s
+
+=== 07_pruebas_calidad.py ===
+ id resultado  registros_que_fallan                                                                                             prueba
+T01      PASS                     0                                                         Balance de filas: RAW = CLEAN + cuarentena
+T02      PASS                     0                                                                          flight_id único y no nulo
+T03      PASS                     0                    Clave natural única (fecha, aerolínea, vuelo, origen, destino, hora programada)
+T04      PASS                     0                              Claves obligatorias sin nulos (fecha_id, airline_id, origen, destino)
+T05      PASS                     0                                                    Integridad: airline_id existe en ref_aerolineas
+T06      PASS                     0                             Integridad: aeropuertos de origen y destino existen en ref_aeropuertos
+T07      PASS                     0                                                          Integridad: fecha_id existe en ref_fechas
+T08      PASS                     0                                                  Fechas dentro del periodo 2016-01-01 a 2026-09-30
+T09      PASS                     0                                         estado_vuelo y categoria_retraso sin nulos y en su dominio
+T10      PASS                     0                                                 retraso_15 coherente con retraso_llegada_min >= 15
+T11      PASS                     0                                  retraso_total_min no negativo y nulo solo en cancelados/desviados
+T12      PASS                     0                                                               Cancelados con código de cancelación
+T13      PASS                     0 Llegada programada UTC posterior a la salida programada UTC (o NULL por horario imposible marcado)
+T14      PASS                     0                                           Distancia positiva y duración programada positiva o nula
+T15      PASS                  2830                    Hora local de llegada reconstruida coincide con la BTS (≤ 0.5 % de diferencias)
+T16      PASS                227241                                                             Cobertura de clima en el origen ≥ 98 %
+T17      PASS                     0                                                         Ningún mes pierde más del 2 % de sus filas
+T18      PASS                     0                                                                    Sin duplicados exactos en CLEAN
+T19      PASS                   167                         Causas de retraso suman el retraso de llegada en vuelos retrasados (aviso)
+--- 07_pruebas_calidad.py: código 0 en 21 s
+
+=== 08_diccionario.py ===
+110 columnas documentadas; sin descripción: []
+--- 08_diccionario.py: código 0 en 0 s
+
+=== 09_documentacion.py ===
+documentación generada en /Users/admin/Desktop/TRABAJO/Maestria/DataAnalytics/ProyectoFinal/docs/etl
+--- 09_documentacion.py: código 0 en 0 s

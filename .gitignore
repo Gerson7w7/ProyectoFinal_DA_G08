@@ -1,0 +1,12 @@
+# Datos pesados: se regeneran con etl/run_etl.py (o se comparten por Drive)
+data/raw/
+data/clima/estaciones/
+data/clean/vuelos_limpios/
+data/etl_trabajo.duckdb*
+data/tmp_duckdb/
+__pycache__/
+.DS_Store
+# Insumos pesados de NOAA (se regeneran con etl/03_aeropuertos.py)
+data/clima/ghcnd-*.txt
+# Enunciado del curso (no se versiona)
+Proyecto Final Analisis De Datos.docx.pdf

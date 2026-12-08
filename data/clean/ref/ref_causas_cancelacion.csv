@@ -1,0 +1,5 @@
+codigo_cancelacion,descripcion_bts,causa_cancelacion
+A,Carrier,aerolínea
+B,Weather,clima
+C,National Air System,sistema nacional de aviación
+D,Security,seguridad

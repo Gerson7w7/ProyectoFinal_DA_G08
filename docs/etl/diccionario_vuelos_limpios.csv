@@ -1,0 +1,111 @@
+columna,tipo,descripcion,origen,disponible_antes_de_salir
+flight_id,BIGINT,"Identificador sustituto del vuelo (orden por fecha, aerolínea, número, hora, origen, destino)",derivada,sí
+fecha_id,BIGINT,Clave de fecha AAAAMMDD (enlaza con ref_fechas / dim_fecha),derivada de FlightDate,sí
+fecha_vuelo,DATE,Fecha local del vuelo en el origen,FlightDate,sí
+trimestre,INTEGER,Trimestre 1-4,ref_fechas,sí
+mes,INTEGER,Mes 1-12,ref_fechas,sí
+nombre_mes,VARCHAR,Nombre del mes en español,ref_fechas,sí
+anio_mes,VARCHAR,Año-mes AAAA-MM,ref_fechas,sí
+semana_iso,BIGINT,Semana ISO 8601,ref_fechas,sí
+dia_semana,INTEGER,Día de la semana 1=lunes … 7=domingo,ref_fechas,sí
+nombre_dia,VARCHAR,Nombre del día en español,ref_fechas,sí
+fin_de_semana,BOOLEAN,Sábado o domingo,ref_fechas,sí
+temporada,VARCHAR,"Estación meteorológica (dic-feb invierno, mar-may primavera, jun-ago verano, sep-nov otoño)",ref_fechas,sí
+dia_festivo,BOOLEAN,Festivo federal de EE. UU. (incluye el día observado),ref_fechas (librería holidays),sí
+nombre_festivo,VARCHAR,Nombre del festivo,ref_fechas,sí
+ventana_festiva,BOOLEAN,A 3 días o menos de un festivo,ref_fechas,sí
+airline_id,INTEGER,Identificador DOT de la aerolínea (clave de dim_airline),DOT_ID_Reporting_Airline,sí
+aerolinea_codigo,VARCHAR,Código de la aerolínea (2 caracteres),Reporting_Airline,sí
+numero_vuelo,INTEGER,Número de vuelo de la aerolínea,Flight_Number_Reporting_Airline,sí
+matricula,VARCHAR,Matrícula de la aeronave,Tail_Number,sí
+origin_airport_id,INTEGER,Identificador BTS del aeropuerto de origen (clave de dim_airport),OriginAirportID,sí
+origen,VARCHAR,Código IATA del origen,Origin,sí
+origen_ciudad,VARCHAR,Ciudad de origen,OriginCityName,sí
+origen_estado,VARCHAR,Estado de origen,OriginState,sí
+tz_origen,VARCHAR,Zona horaria IANA del origen,ref_aeropuertos (timezonefinder),sí
+destination_airport_id,INTEGER,Identificador BTS del aeropuerto de destino (clave de dim_airport),DestAirportID,sí
+destino,VARCHAR,Código IATA del destino,Dest,sí
+destino_ciudad,VARCHAR,Ciudad de destino,DestCityName,sí
+destino_estado,VARCHAR,Estado de destino,DestState,sí
+tz_destino,VARCHAR,Zona horaria IANA del destino,ref_aeropuertos,sí
+ruta,VARCHAR,Par origen-destino (ej. ATL-LAX),derivada,sí
+origen_mercado_id,INTEGER,Mercado de ciudad del origen (agrupa aeropuertos de una ciudad),OriginCityMarketID,sí
+destino_mercado_id,INTEGER,Mercado de ciudad del destino,DestCityMarketID,sí
+distancia_millas,DOUBLE,Distancia entre aeropuertos (millas),Distance,sí
+distancia_km,DOUBLE,Distancia en kilómetros,derivada,sí
+grupo_distancia,INTEGER,Grupo de distancia de 250 millas,DistanceGroup,sí
+salida_prog_local,TIMESTAMP,"Salida programada, hora local del origen",derivada de FlightDate + CRSDepTime,sí
+salida_prog_utc,TIMESTAMP,Salida programada en UTC,derivada (zona horaria del origen),sí
+salida_real_local,TIMESTAMP,"Salida real, hora local del origen (= programada + retraso)",derivada,no
+salida_real_utc,TIMESTAMP,Salida real en UTC,derivada,no
+llegada_prog_local,TIMESTAMP,"Llegada programada, hora local del destino (fecha correcta aunque cruce la medianoche)",derivada (salida UTC + CRSElapsedTime),sí
+llegada_prog_utc,TIMESTAMP,Llegada programada en UTC,derivada,sí
+llegada_real_local,TIMESTAMP,"Llegada real, hora local del destino",derivada,no
+llegada_real_utc,TIMESTAMP,Llegada real en UTC,derivada,no
+hora_salida_prog,BIGINT,Hora local programada de salida 0-23,derivada,sí
+franja_horaria,VARCHAR,"madrugada (0-5), mañana (6-11), tarde (12-17), noche (18-23)",derivada,sí
+bloque_salida,VARCHAR,Bloque horario de salida programada de la BTS,DepTimeBlk,sí
+bloque_llegada,VARCHAR,Bloque horario de llegada programada de la BTS,ArrTimeBlk,sí
+duracion_prog_min,INTEGER,Duración programada puerta a puerta (min); <= 0 se anula,CRSElapsedTime,sí
+duracion_real_min,INTEGER,Duración real puerta a puerta (min),ActualElapsedTime,no
+tiempo_aire_min,INTEGER,Tiempo en el aire (min),AirTime,no
+taxi_salida_min,INTEGER,Rodaje de salida (min),TaxiOut,no
+taxi_llegada_min,INTEGER,Rodaje de llegada (min),TaxiIn,no
+retraso_salida_min,INTEGER,"Retraso de salida (min, negativo = adelantado)",DepDelay,no
+salida_retrasada_15,BOOLEAN,Salida con 15 min o más de retraso,DepDel15,no
+grupo_retraso_salida,INTEGER,Grupo de retraso de salida (intervalos de 15 min),DepartureDelayGroups,no
+retraso_llegada_min,INTEGER,"Retraso de llegada (min, negativo = adelantado)",ArrDelay,no
+retraso_15,BOOLEAN,OBJETIVO: llegada con 15 min o más de retraso (NULL si cancelado/desviado),ArrDel15,no (objetivo)
+grupo_retraso_llegada,INTEGER,Grupo de retraso de llegada,ArrivalDelayGroups,no
+retraso_total_min,INTEGER,"Retraso total a la llegada, negativos = 0 (= suma de causas si >= 15)",derivada de ArrDelay,no
+categoria_retraso,VARCHAR,a_tiempo <15 | leve 15-44 | moderado 45-119 | severo >=120 | cancelado | desviado | sin_dato,derivada,no
+estado_vuelo,VARCHAR,a_tiempo | retrasado | cancelado | desviado | sin_dato,derivada,no
+minutos_recuperados_en_vuelo,INTEGER,Retraso de salida − retraso de llegada,derivada,no
+retraso_aerolinea_min,INTEGER,Minutos de retraso atribuidos a la aerolínea,CarrierDelay,no
+retraso_clima_min,INTEGER,Minutos atribuidos a clima extremo,WeatherDelay,no
+retraso_nas_min,INTEGER,Minutos atribuidos al sistema nacional de aviación,NASDelay,no
+retraso_seguridad_min,INTEGER,Minutos atribuidos a seguridad,SecurityDelay,no
+retraso_avion_tardio_min,INTEGER,Minutos por llegada tardía del avión anterior,LateAircraftDelay,no
+causa_principal_retraso,VARCHAR,Causa con más minutos en vuelos retrasados >= 15,derivada,no
+cancelado,BOOLEAN,Vuelo cancelado,Cancelled,no
+codigo_cancelacion,VARCHAR,Código A/B/C/D,CancellationCode,no
+causa_cancelacion,VARCHAR,aerolínea | clima | sistema nacional de aviación | seguridad,L_CANCELLATION,no
+desviado,BOOLEAN,Vuelo desviado,Diverted,no
+aterrizajes_desvio,INTEGER,Número de aterrizajes por desvío,DivAirportLandings,no
+desvio_llego_destino,BOOLEAN,El vuelo desviado llegó a su destino,DivReachedDest,no
+retraso_llegada_desvio_min,INTEGER,Retraso de llegada del vuelo desviado,DivArrDelay,no
+aeropuerto_desvio,VARCHAR,Primer aeropuerto de desvío,Div1Airport,no
+primera_salida_puerta_hhmm,SMALLINT,Primera salida de puerta (regreso a puerta),FirstDepTime,no
+tiempo_extra_puerta_min,INTEGER,Tiempo total adicional fuera de puerta (min),TotalAddGTime,no
+mayor_tiempo_extra_puerta_min,INTEGER,Mayor tiempo adicional fuera de puerta (min),LongestAddGTime,no
+regreso_a_puerta,BOOLEAN,El avión regresó a la puerta antes de salir,derivada,no
+clima_origen_precip_mm,DOUBLE,"Precipitación del día (mm) en el origen, día de salida",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_origen_nieve_mm,DOUBLE,"Nevada del día (mm) en el origen, día de salida",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_origen_temp_max_c,DOUBLE,"Temperatura máxima (°C) en el origen, día de salida",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_origen_temp_min_c,DOUBLE,"Temperatura mínima (°C) en el origen, día de salida",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_origen_racha_max_ms,DOUBLE,"Ráfaga máxima de 2 min (m/s) en el origen, día de salida",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_origen_tormenta,BOOLEAN,"Tormenta eléctrica reportada en el origen, día de salida",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_origen_niebla,BOOLEAN,"Niebla reportada en el origen, día de salida",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_origen_adverso,BOOLEAN,"Clima adverso: lluvia >= 25.4 mm, nevada, ráfaga >= 17 m/s, tormenta, hielo, granizo o ventisca en el origen, día de salida",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_origen_indice_adverso,INTEGER,"Número de condiciones adversas del día (0-8) en el origen, día de salida",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_destino_precip_mm,DOUBLE,"Precipitación del día (mm) en el destino, día de llegada programada",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_destino_nieve_mm,DOUBLE,"Nevada del día (mm) en el destino, día de llegada programada",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_destino_temp_max_c,DOUBLE,"Temperatura máxima (°C) en el destino, día de llegada programada",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_destino_temp_min_c,DOUBLE,"Temperatura mínima (°C) en el destino, día de llegada programada",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_destino_racha_max_ms,DOUBLE,"Ráfaga máxima de 2 min (m/s) en el destino, día de llegada programada",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_destino_tormenta,BOOLEAN,"Tormenta eléctrica reportada en el destino, día de llegada programada",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_destino_niebla,BOOLEAN,"Niebla reportada en el destino, día de llegada programada",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_destino_adverso,BOOLEAN,"Clima adverso: lluvia >= 25.4 mm, nevada, ráfaga >= 17 m/s, tormenta, hielo, granizo o ventisca en el destino, día de llegada programada",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+clima_destino_indice_adverso,INTEGER,"Número de condiciones adversas del día (0-8) en el destino, día de llegada programada",NOAA GHCN-Daily (estación del aeropuerto),observado (usar como aproximación del pronóstico)
+f_duracion_prog_invalida,BOOLEAN,Bandera de calidad: CRSElapsedTime <= 0 (se anuló),regla de validación,—
+f_tiempos_invalidos,BOOLEAN,Bandera de calidad: rodaje o tiempo en aire inválido (se anuló),regla de validación,—
+f_sin_retraso_llegada,BOOLEAN,Bandera de calidad: operado y no desviado sin dato de retraso de llegada,regla de validación,—
+f_retraso_extremo,BOOLEAN,Bandera de calidad: retraso de salida o llegada > 24 h (se conserva),regla de validación,—
+f_causas_inconsistentes,BOOLEAN,Bandera de calidad: retrasado >= 15 sin causas o causas que no suman el retraso,regla de validación,—
+f_cancelado_con_salida,BOOLEAN,Bandera de calidad: cancelado después de salir de la puerta,regla de validación,—
+f_horario_prog_imposible,BOOLEAN,Bandera de calidad: la llegada programada no es posterior a la salida (horario imposible en la fuente; llegadas en NULL),regla de validación,—
+f_llegada_prog_no_coincide,BOOLEAN,Bandera de calidad: la hora local de llegada reconstruida no coincide con CRSArrTime,regla de validación,—
+f_salida_real_no_coincide,BOOLEAN,Bandera de calidad: la hora real de salida reconstruida no coincide con DepTime,regla de validación,—
+archivo_origen,VARCHAR,Archivo zip de la BTS del que proviene la fila (linaje),ETL,—
+fila_origen,BIGINT,Número de fila en el archivo de origen (linaje),ETL,—
+anio,BIGINT,Año,ref_fechas,sí

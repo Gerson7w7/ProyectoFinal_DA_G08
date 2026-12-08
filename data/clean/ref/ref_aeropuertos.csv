@@ -1,0 +1,398 @@
+airport_id,codigo,ciudad,estado,codigos_historicos,apariciones,primera_fecha,ultima_fecha,nombre,lat,lon,icao_o_ident,fuente_coordenadas,zona_horaria,estacion_ghcn,dist_estacion_km,tipo_estacion
+10397,ATL,"Atlanta, GA",GA,ATL,7298776,2016-01-01,2026-09-30,Hartsfield-Jackson Atlanta International,33.6367,-84.428101,KATL,ourairports_iata,America/New_York,USW00013874,1.52,primer_orden
+13930,ORD,"Chicago, IL",IL,ORD,6037627,2016-01-01,2026-09-30,Chicago O'Hare International,41.9786,-87.9048,KORD,ourairports_iata,America/Chicago,USW00094846,3.01,primer_orden
+11298,DFW,"Dallas/Fort Worth, TX",TX,DFW,5787956,2016-01-01,2026-09-30,Dallas/Fort Worth International,32.896801,-97.038002,KDFW,ourairports_iata,America/Chicago,USW00003927,1.51,primer_orden
+11292,DEN,"Denver, CO",CO,DEN,5650056,2016-01-01,2026-09-30,Denver International,39.860027,-104.673792,KDEN,ourairports_iata,America/Denver,USW00003017,2.12,primer_orden
+12892,LAX,"Los Angeles, CA",CA,LAX,4159495,2016-01-01,2026-09-30,Los Angeles International,33.942501,-118.407997,KLAX,ourairports_iata,America/Los_Angeles,USW00023174,2.02,primer_orden
+11057,CLT,"Charlotte, NC",NC,CLT,3998509,2016-01-01,2026-09-30,Charlotte Douglas International,35.2140007019043,-80.94309997558594,KCLT,ourairports_iata,America/New_York,USW00013881,1.4,primer_orden
+14107,PHX,"Phoenix, AZ",AZ,PHX,3650659,2016-01-01,2026-09-30,Phoenix Sky Harbor International,33.435302,-112.005905,KPHX,ourairports_iata,America/Phoenix,USW00023183,0.86,primer_orden
+12889,LAS,"Las Vegas, NV",NV,LAS,3494625,2016-01-01,2026-09-30,Harry Reid International,36.083361,-115.151817,KLAS,ourairports_iata,America/Los_Angeles,USW00023169,1.64,primer_orden
+14747,SEA,"Seattle, WA",WA,SEA,3227096,2016-01-01,2026-09-30,Seattle/Tacoma International,47.447943,-122.310276,KSEA,ourairports_iata,America/Los_Angeles,USW00024233,0.48,primer_orden
+14771,SFO,"San Francisco, CA",CA,SFO,3080111,2016-01-01,2026-09-30,San Francisco International,37.619806,-122.374821,KSFO,ourairports_iata,America/Los_Angeles,USW00023234,0.81,primer_orden
+13204,MCO,"Orlando, FL",FL,MCO,3034877,2016-01-01,2026-09-30,Orlando International,28.429399490356445,-81.30899810791016,KMCO,ourairports_iata,America/New_York,USW00012815,1.93,primer_orden
+12953,LGA,"New York, NY",NY,LGA,2839434,2016-01-01,2026-09-30,LaGuardia,40.777199,-73.872597,KLGA,ourairports_iata,America/New_York,USW00014732,0.69,primer_orden
+12266,IAH,"Houston, TX",TX,IAH,2821149,2016-01-01,2026-09-30,George Bush Intercontinental/Houston,29.9844,-95.3414,KIAH,ourairports_iata,America/Chicago,USW00012960,1.87,primer_orden
+11433,DTW,"Detroit, MI",MI,DTW,2808431,2016-01-01,2026-09-30,Detroit Metro Wayne County,42.21377,-83.353786,KDTW,ourairports_iata,America/Detroit,USW00094847,2.68,primer_orden
+10721,BOS,"Boston, MA",MA,BOS,2765087,2016-01-01,2026-09-30,Logan International,42.36197,-71.0079,KBOS,ourairports_iata,America/New_York,USW00014739,0.21,primer_orden
+13487,MSP,"Minneapolis, MN",MN,MSP,2749859,2016-01-01,2026-09-30,Minneapolis-St Paul International,44.880081,-93.221741,KMSP,ourairports_iata,America/Chicago,USW00014922,0.96,primer_orden
+11618,EWR,"Newark, NJ",NJ,EWR,2558413,2016-01-01,2026-09-30,Newark Liberty International,40.6894,-74.170545,KEWR,ourairports_iata,America/New_York,USW00014734,0.74,primer_orden
+11278,DCA,"Washington, DC",VA,DCA,2487443,2016-01-01,2026-09-30,Ronald Reagan Washington National,38.8521,-77.037697,KDCA,ourairports_iata,America/New_York,USW00013743,0.62,primer_orden
+14869,SLC,"Salt Lake City, UT",UT,SLC,2396519,2016-01-01,2026-09-30,Salt Lake City International,40.78886,-111.979866,KSLC,ourairports_iata,America/Denver,USW00024127,2.39,primer_orden
+12478,JFK,"New York, NY",NY,JFK,2324755,2016-01-01,2026-09-30,John F. Kennedy International,40.639447,-73.779317,KJFK,ourairports_iata,America/New_York,USW00094789,1.3,primer_orden
+10821,BWI,"Baltimore, MD",MD,BWI,2005194,2016-01-01,2026-09-30,Baltimore/Washington International Thurgood Marshall,39.1754,-76.668297,KBWI,ourairports_iata,America/New_York,USW00093721,1.39,primer_orden
+14100,PHL,"Philadelphia, PA",PA,PHL,1981513,2016-01-01,2026-09-30,Philadelphia International,39.871899,-75.241096,KPHL,ourairports_iata,America/New_York,USW00013739,1.22,primer_orden
+13303,MIA,"Miami, FL",FL,MIA,1956411,2016-01-01,2026-09-30,Miami International,25.796011,-80.289751,KMIA,ourairports_iata,America/New_York,USW00012839,2.86,primer_orden
+11697,FLL,"Fort Lauderdale, FL",FL,FLL,1885875,2016-01-01,2026-09-30,Fort Lauderdale-Hollywood International,26.072599,-80.152702,KFLL,ourairports_iata,America/New_York,USW00012849,1.18,primer_orden
+14679,SAN,"San Diego, CA",CA,SAN,1820731,2016-01-01,2026-09-30,San Diego International,32.733601,-117.190002,KSAN,ourairports_iata,America/Los_Angeles,USW00023188,0.65,primer_orden
+10693,BNA,"Nashville, TN",TN,BNA,1740257,2016-01-01,2026-09-30,Nashville International,36.1245,-86.6782,KBNA,ourairports_iata,America/Chicago,USW00013897,1.78,primer_orden
+13232,MDW,"Chicago, IL",IL,MDW,1684258,2016-01-01,2026-09-30,Chicago Midway International,41.785999,-87.752403,KMDW,ourairports_iata,America/Chicago,USW00014819,0.31,primer_orden
+15304,TPA,"Tampa, FL",FL,TPA,1552955,2016-01-01,2026-09-30,Tampa International,27.9755,-82.533203,KTPA,ourairports_iata,America/New_York,USW00012842,1.51,primer_orden
+10423,AUS,"Austin, TX",TX,AUS,1501215,2016-01-01,2026-09-30,Austin - Bergstrom International,30.197535,-97.662015,KAUS,ourairports_iata,America/Chicago,USW00013904,2.36,primer_orden
+11259,DAL,"Dallas, TX",TX,DAL,1462774,2016-01-01,2026-09-30,Dallas Love Field,32.844776,-96.847653,KDAL,ourairports_iata,America/Chicago,USW00013960,1.32,primer_orden
+15016,STL,"St. Louis, MO",MO,STL,1274866,2016-01-01,2026-09-30,St Louis Lambert International,38.748697,-90.370003,KSTL,ourairports_iata,America/Chicago,USW00013994,0.51,primer_orden
+14057,PDX,"Portland, OR",OR,PDX,1253042,2016-01-01,2026-09-30,Portland International,45.588699,-122.598,KPDX,ourairports_iata,America/Los_Angeles,USW00024229,1.18,primer_orden
+12191,HOU,"Houston, TX",TX,HOU,1150969,2016-01-01,2026-09-30,William P Hobby,29.645336,-95.276812,KHOU,ourairports_iata,America/Chicago,USW00012918,0.52,primer_orden
+12264,IAD,"Washington, DC",VA,IAD,1122975,2016-01-01,2026-09-30,Washington Dulles International,38.9445,-77.455803,KIAD,ourairports_iata,America/New_York,USW00093738,1.32,primer_orden
+12173,HNL,"Honolulu, HI",HI,HNL,1107465,2016-01-01,2026-09-30,Daniel K Inouye International,21.318387,-157.92567,PHNL,ourairports_iata,Pacific/Honolulu,USW00022521,1.55,primer_orden
+14492,RDU,"Raleigh/Durham, NC",NC,RDU,1089628,2016-01-01,2026-09-30,Raleigh-Durham International,35.878659,-78.7873,KRDU,ourairports_iata,America/New_York,USW00013722,1.58,primer_orden
+14893,SMF,"Sacramento, CA",CA,SMF,1046127,2016-01-01,2026-09-30,Sacramento International,38.6954,-121.591003,KSMF,ourairports_iata,America/Los_Angeles,USW00093225,0.66,primer_orden
+14831,SJC,"San Jose, CA",CA,SJC,1027230,2016-01-01,2026-09-30,Norman Y. Mineta San Jose International,37.362452,-121.929188,KSJC,ourairports_iata,America/Los_Angeles,USW00023293,0.54,primer_orden
+13495,MSY,"New Orleans, LA",LA,MSY,1018917,2016-01-01,2026-09-30,Louis Armstrong New Orleans International,29.993401,-90.264673,KMSY,ourairports_iata,America/Chicago,USW00012916,1.34,primer_orden
+13198,MCI,"Kansas City, MO",MO,MCI,999469,2016-01-01,2026-09-30,Kansas City International,39.301699,-94.713893,KMCI,ourairports_iata,America/Chicago,USW00003947,1.53,primer_orden
+13796,OAK,"Oakland, CA",CA,OAK,928029,2016-01-01,2026-09-30,Oakland International,37.720085,-122.221184,KOAK,ourairports_iata,America/Los_Angeles,USW00023230,1.08,primer_orden
+14908,SNA,"Santa Ana, CA",CA,SNA,883254,2016-01-01,2026-09-30,John Wayne Airport-Orange County,33.675063,-117.869281,KSNA,ourairports_iata,America/Los_Angeles,USW00093184,0.54,primer_orden
+12339,IND,"Indianapolis, IN",IN,IND,872286,2016-01-01,2026-09-30,Indianapolis International,39.7173,-86.294403,KIND,ourairports_iata,America/Indiana/Indianapolis,USW00093819,1.63,primer_orden
+11042,CLE,"Cleveland, OH",OH,CLE,843444,2016-01-01,2026-09-30,Cleveland-Hopkins International,41.411701,-81.8498,KCLE,ourairports_iata,America/New_York,USW00014820,0.87,primer_orden
+14122,PIT,"Pittsburgh, PA",PA,PIT,832475,2016-01-01,2026-09-30,Pittsburgh International,40.491501,-80.232903,KPIT,ourairports_iata,America/New_York,USW00094823,1.74,primer_orden
+11066,CMH,"Columbus, OH",OH,CMH,799313,2016-01-01,2026-09-30,John Glenn Columbus International,39.998001,-82.891899,KCMH,ourairports_iata,America/New_York,USW00014821,1.52,primer_orden
+14683,SAT,"San Antonio, TX",TX,SAT,766363,2016-01-01,2026-09-30,San Antonio International,29.533701,-98.469803,KSAT,ourairports_iata,America/Chicago,USW00012921,1.8,primer_orden
+11193,CVG,"Cincinnati, OH",KY,CVG,739661,2016-01-01,2026-09-30,Cincinnati/Northern Kentucky International,39.048801,-84.667801,KCVG,ourairports_iata,America/New_York,USW00093814,0.64,primer_orden
+14635,RSW,"Fort Myers, FL",FL,RSW,724746,2016-01-01,2026-09-30,Southwest Florida International,26.534685,-81.752816,KRSW,ourairports_iata,America/New_York,USW00012894,0.54,primer_orden
+14843,SJU,"San Juan, PR",PR,SJU,626337,2016-01-01,2026-09-30,Luis Munoz Marin International,18.4394,-66.001801,TJSJ,ourairports_iata,America/Puerto_Rico,RQW00011641,1.2,primer_orden
+13342,MKE,"Milwaukee, WI",WI,MKE,597708,2016-01-01,2026-09-30,General Mitchell International,42.947201,-87.896599,KMKE,ourairports_iata,America/Chicago,USW00014839,1.07,primer_orden
+10800,BUR,"Burbank, CA",CA,BUR,575501,2016-01-01,2026-09-30,Bob Hope,34.202834,-118.35805,KBUR,ourairports_iata,America/Los_Angeles,USW00023152,0.78,primer_orden
+12451,JAX,"Jacksonville, FL",FL,JAX,562356,2016-01-01,2026-09-30,Jacksonville International,30.492469,-81.687813,KJAX,ourairports_iata,America/New_York,USW00013889,1.6,primer_orden
+14027,DJT,"West Palm Beach/Palm Beach, FL",FL,DJT|PBI,548393,2016-01-01,2026-09-30,Donald J Trump International,26.683201,-80.095596,KPBI,ourairports_iata,America/New_York,USW00012844,0.41,primer_orden
+13830,OGG,"Kahului, HI",HI,OGG,541661,2016-01-01,2026-09-30,Kahului Airport,20.896263,-156.431837,PHOG,ourairports_iata,Pacific/Honolulu,USW00022516,0.89,primer_orden
+10529,BDL,"Hartford, CT",CT,BDL,485474,2016-01-01,2026-09-30,Bradley International,41.938555,-72.688016,KBDL,ourairports_iata,America/New_York,USW00014740,0.52,primer_orden
+13891,ONT,"Ontario, CA",CA,ONT,479949,2016-01-01,2026-09-30,Ontario International,34.056,-117.600998,KONT,ourairports_iata,America/Los_Angeles,USW00003102,2.24,primer_orden
+13871,OMA,"Omaha, NE",NE,OMA,476275,2016-01-01,2026-09-30,Eppley Airfield,41.3032,-95.894096,KOMA,ourairports_iata,America/Chicago,USW00014942,1.17,primer_orden
+10994,CHS,"Charleston, SC",SC,CHS,469722,2016-01-01,2026-09-30,Charleston AFB/International,32.896159,-80.038151,KCHS,ourairports_iata,America/New_York,USW00013880,0.44,primer_orden
+10140,ABQ,"Albuquerque, NM",NM,ABQ,459016,2016-01-01,2026-09-30,Albuquerque International Sunport,35.039976,-106.608925,KABQ,ourairports_iata,America/Denver,USW00023050,0.64,primer_orden
+13244,MEM,"Memphis, TN",TN,MEM,443831,2016-01-01,2026-09-30,Memphis International,35.043845,-89.97634,KMEM,ourairports_iata,America/Chicago,USW00013893,1.67,primer_orden
+10713,BOI,"Boise, ID",ID,BOI,439961,2016-01-01,2026-09-30,Boise Air Terminal,43.5644,-116.223,KBOI,ourairports_iata,America/Boise,USW00024131,1.45,primer_orden
+13851,OKC,"Oklahoma City, OK",OK,OKC,439496,2016-01-01,2026-09-30,Okc Will Rogers International,35.393388,-97.598248,KOKC,ourairports_iata,America/Chicago,USW00013967,0.6,primer_orden
+10792,BUF,"Buffalo, NY",NY,BUF,426751,2016-01-01,2026-09-30,Buffalo Niagara International,42.940498,-78.732201,KBUF,ourairports_iata,America/New_York,USW00014733,1.0,primer_orden
+14730,SDF,"Louisville, KY",KY,SDF,422121,2016-01-01,2026-09-30,Louisville Muhammad Ali International,38.1706,-85.735076,KSDF,ourairports_iata,America/Kentucky/Louisville,USW00093821,0.85,primer_orden
+13931,ORF,"Norfolk, VA",VA,ORF,401724,2016-01-01,2026-09-30,Norfolk International,36.895341,-76.201,KORF,ourairports_iata,America/New_York,USW00013737,1.17,primer_orden
+14570,RNO,"Reno, NV",NV,RNO,398370,2016-01-01,2026-09-30,Reno/Tahoe International,39.4991,-119.767998,KRNO,ourairports_iata,America/Los_Angeles,USW00023185,0.97,primer_orden
+14524,RIC,"Richmond, VA",VA,RIC,391559,2016-01-01,2026-09-30,Richmond International,37.505199,-77.319702,KRIC,ourairports_iata,America/New_York,USW00013740,0.79,primer_orden
+10299,ANC,"Anchorage, AK",AK,ANC,390459,2016-01-01,2026-09-30,Ted Stevens Anchorage International,61.179004,-149.992561,PANC,ourairports_iata,America/Anchorage,USW00026491,1.48,primer_orden
+15376,TUS,"Tucson, AZ",AZ,TUS,367619,2016-01-01,2026-09-30,Tucson International,32.115004,-110.938053,KTUS,ourairports_iata,America/Phoenix,USW00023160,2.54,primer_orden
+11986,GRR,"Grand Rapids, MI",MI,GRR,337849,2016-01-01,2026-09-30,Gerald R. Ford International,42.880798,-85.522797,KGRR,ourairports_iata,America/Detroit,USW00094860,2.32,primer_orden
+15370,TUL,"Tulsa, OK",OK,TUL,332665,2016-01-01,2026-09-30,Tulsa International,36.197084,-95.886225,KTUL,ourairports_iata,America/Chicago,USW00013968,0.73,primer_orden
+14685,SAV,"Savannah, GA",GA,SAV,329899,2016-01-01,2026-09-30,Savannah/Hilton Head International,32.126591,-81.19998,KSAV,ourairports_iata,America/New_York,USW00003822,0.57,primer_orden
+10599,BHM,"Birmingham, AL",AL,BHM,327236,2016-01-01,2026-09-30,Birmingham-Shuttlesworth International,33.562877,-86.750712,KBHM,ourairports_iata,America/Chicago,USW00013876,0.61,primer_orden
+11884,GEG,"Spokane, WA",WA,GEG,325358,2016-01-01,2026-09-30,Spokane International,47.6199,-117.533997,KGEG,ourairports_iata,America/Los_Angeles,USW00024157,0.49,primer_orden
+11540,ELP,"El Paso, TX",TX,ELP,322683,2016-01-01,2026-09-30,El Paso International,31.809908,-106.375607,KELP,ourairports_iata,America/Denver,USW00023044,0.31,primer_orden
+12954,LGB,"Long Beach, CA",CA,LGB,316465,2016-01-01,2026-09-30,Long Beach Airport,33.816523,-118.149891,KLGB,ourairports_iata,America/Los_Angeles,USW00023129,0.59,primer_orden
+12758,KOA,"Kona, HI",HI,KOA,311964,2016-01-01,2026-09-30,Ellison Onizuka Kona International at Keahole,19.738783,-156.045603,PHKO,ourairports_iata,Pacific/Honolulu,USW00021510,0.28,primer_orden
+14307,PVD,"Providence, RI",RI,PVD,309921,2016-01-01,2026-09-30,Rhode Island Tf Green International,41.725038,-71.425668,KPVD,ourairports_iata,America/New_York,USW00014765,0.63,primer_orden
+12982,LIH,"Lihue, HI",HI,LIH,289980,2016-01-01,2026-09-30,Lihue Airport,21.974393,-159.337146,PHLI,ourairports_iata,Pacific/Honolulu,USW00022536,0.71,primer_orden
+11423,DSM,"Des Moines, IA",IA,DSM,289752,2016-01-01,2026-09-30,Des Moines International,41.534027,-93.656719,KDSM,ourairports_iata,America/Chicago,USW00014933,0.3,primer_orden
+15412,TYS,"Knoxville, TN",TN,TYS,274284,2016-01-01,2026-09-30,McGhee Tyson,35.811001,-83.994003,KTYS,ourairports_iata,America/New_York,USW00013891,1.08,primer_orden
+14262,PSP,"Palm Springs, CA",CA,PSP,266188,2016-01-01,2026-09-30,Palm Springs International,33.8297,-116.507004,KPSP,ourairports_iata,America/Los_Angeles,USW00093138,0.87,primer_orden
+11996,GSP,"Greer, SC",SC,GSP,263002,2016-01-01,2026-09-30,Greenville-Spartanburg International,34.895699,-82.218903,KGSP,ourairports_iata,America/New_York,USW00003870,1.38,primer_orden
+13577,MYR,"Myrtle Beach, SC",SC,MYR,261797,2016-01-01,2026-09-30,Myrtle Beach International,33.679699,-78.928299,KMYR,ourairports_iata,America/New_York,USW00013717,0.61,primer_orden
+14986,SRQ,"Sarasota/Bradenton, FL",FL,SRQ,245866,2016-01-01,2026-09-30,Sarasota/Bradenton International,27.394631,-82.554359,KSRQ,ourairports_iata,America/New_York,USW00012871,0.86,primer_orden
+12992,LIT,"Little Rock, AR",AR,LIT,241229,2016-01-01,2026-09-30,Bill and Hillary Clinton Nat Adams Field,34.729222,-92.223591,KLIT,ourairports_iata,America/Chicago,USW00013963,1.14,primer_orden
+13485,MSN,"Madison, WI",WI,MSN,237078,2016-01-01,2026-09-30,Dane County Regional-Truax Field,43.1399,-89.337502,KMSN,ourairports_iata,America/Chicago,USW00014837,0.64,primer_orden
+10257,ALB,"Albany, NY",NY,ALB,235968,2016-01-01,2026-09-30,Albany International,42.748299,-73.801697,KALB,ourairports_iata,America/New_York,USW00014735,0.24,primer_orden
+14193,PNS,"Pensacola, FL",FL,PNS,234851,2016-01-01,2026-09-30,Pensacola International,30.472718,-87.186639,KPNS,ourairports_iata,America/Chicago,USW00013899,0.38,primer_orden
+11638,FAT,"Fresno, CA",CA,FAT,232888,2016-01-01,2026-09-30,Fresno Yosemite International,36.775767,-119.718018,KFAT,ourairports_iata,America/Los_Angeles,USW00093193,0.51,primer_orden
+14576,ROC,"Rochester, NY",NY,ROC,230705,2016-01-01,2026-09-30,Frederick Douglass Grtr Rochester International,43.1189,-77.672401,KROC,ourairports_iata,America/New_York,USW00014768,0.3,primer_orden
+11109,COS,"Colorado Springs, CO",CO,COS,229995,2016-01-01,2026-09-30,City of Colorado Springs Municipal,38.805801,-104.700996,KCOS,ourairports_iata,America/Denver,USW00093037,1.15,primer_orden
+15919,XNA,"Fayetteville, AR",AR,XNA,228026,2016-01-01,2026-09-30,Northwest Arkansas National,36.281898,-94.306801,KXNA,ourairports_iata,America/Chicago,USW00053922,0.96,primer_orden
+15096,SYR,"Syracuse, NY",NY,SYR,227729,2016-01-01,2026-09-30,Syracuse Hancock International,43.11119842529297,-76.1063003540039,KSYR,ourairports_iata,America/New_York,USW00014771,0.2,primer_orden
+11995,GSO,"Greensboro/High Point, NC",NC,GSO,209738,2016-01-01,2026-09-30,Piedmont Triad International,36.09937,-79.937262,KGSO,ourairports_iata,America/New_York,USW00013723,0.59,primer_orden
+14321,PWM,"Portland, ME",ME,PWM,209208,2016-01-01,2026-09-30,Portland International Jetport,43.646198,-70.309303,KPWM,ourairports_iata,America/New_York,USW00014764,0.56,primer_orden
+12197,HPN,"White Plains, NY",NY,HPN,204051,2016-01-01,2026-09-30,Westchester County,41.06700134277344,-73.70760345458984,KHPN,ourairports_iata,America/New_York,USW00094745,0.6,primer_orden
+12278,ICT,"Wichita, KS",KS,ICT,201880,2016-01-01,2026-09-30,Wichita Dwight D Eisenhower National,37.650314,-97.428583,KICT,ourairports_iata,America/Chicago,USW00003928,1.36,primer_orden
+15624,VPS,"Valparaiso, FL",FL,VPS,181347,2016-01-01,2026-09-30,Eglin AFB Destin Fort Walton Beach,30.481315,-86.515839,KVPS,ourairports_iata,America/Chicago,USW00053853,10.83,primer_orden
+10849,BZN,"Bozeman, MT",MT,BZN,179821,2016-01-01,2026-09-30,Bozeman Yellowstone International,45.778853,-111.153711,KBZN,ourairports_iata,America/Denver,USW00024132,1.13,primer_orden
+11267,DAY,"Dayton, OH",OH,DAY,179677,2016-01-01,2026-09-30,James M Cox/Dayton International,39.902401,-84.219398,KDAY,ourairports_iata,America/New_York,USW00093815,0.45,primer_orden
+10431,AVL,"Asheville, NC",NC,AVL,177762,2016-01-01,2026-09-30,Asheville Regional,35.435488,-82.541853,KAVL,ourairports_iata,America/New_York,USW00003812,0.56,primer_orden
+13158,MAF,"Midland/Odessa, TX",TX,MAF,172874,2016-01-01,2026-09-30,Midland International Air and Space Port,31.942499,-102.202003,KMAF,ourairports_iata,America/Chicago,USW00023023,1.21,primer_orden
+14761,SFB,"Sanford, FL",FL,SFB,169691,2018-01-01,2026-09-30,Orlando Sanford International,28.774277,-81.234626,KSFB,ourairports_iata,America/New_York,USW00012854,1.04,primer_orden
+12945,LEX,"Lexington, KY",KY,LEX,164855,2016-01-01,2026-09-30,Blue Grass,38.035066,-84.606738,KLEX,ourairports_iata,America/New_York,USW00093820,0.43,primer_orden
+11003,CID,"Cedar Rapids/Iowa City, IA",IA,CID,161086,2016-01-01,2026-09-30,The Eastern Iowa,41.884701,-91.7108,KCID,ourairports_iata,America/Chicago,USW00014990,1.16,primer_orden
+12217,HSV,"Huntsville, AL",AL,HSV,156352,2016-01-01,2026-09-30,Huntsville International-Carl T Jones Field,34.636244,-86.774378,KHSV,ourairports_iata,America/Chicago,USW00003856,1.39,primer_orden
+11481,ECP,"Panama City, FL",FL,ECP,151623,2016-01-01,2026-09-30,Northwest Florida Beaches International,30.357106,-85.795414,KECP,ourairports_iata,America/Chicago,USW00073805,1.17,primer_orden
+14783,SGF,"Springfield, MO",MO,SGF,150385,2016-01-01,2026-09-30,Springfield-Branson National,37.245047,-93.388596,KSGF,ourairports_iata,America/Chicago,USW00013995,1.52,primer_orden
+14689,SBA,"Santa Barbara, CA",CA,SBA,147874,2016-01-01,2026-09-30,Santa Barbara Municipal,34.426201,-119.839996,KSBA,ourairports_iata,America/Los_Angeles,USW00023190,0.32,primer_orden
+10785,BTV,"Burlington, VT",VT,BTV,142605,2016-01-01,2026-09-30,Patrick Leahy Burlington International,44.471901,-73.153297,KBTV,ourairports_iata,America/New_York,USW00014742,0.48,primer_orden
+14112,PIE,"St. Petersburg, FL",FL,PIE,140194,2018-01-01,2026-09-30,St Pete Clearwater International,27.9102,-82.687401,KPIE,ourairports_iata,America/New_York,USW00012873,0.31,primer_orden
+11775,FSD,"Sioux Falls, SD",SD,FSD,140068,2016-01-01,2026-09-30,Joe Foss Field,43.585463,-96.741152,KFSD,ourairports_iata,America/Chicago,USW00014944,0.98,primer_orden
+12448,JAN,"Jackson/Vicksburg, MS",MS,JAN,139978,2016-01-01,2026-09-30,Jackson Medgar Wiley Evers International,32.311199,-90.075897,KJAN,ourairports_iata,America/Chicago,USW00003940,0.96,primer_orden
+13296,MHT,"Manchester, NH",NH,MHT,139958,2016-01-01,2026-09-30,Manchester Boston Regional,42.932598,-71.435699,KMHT,ourairports_iata,America/New_York,USW00014710,0.32,primer_orden
+10372,ASE,"Aspen, CO",CO,ASE,138685,2016-01-01,2026-09-30,Aspen Pitkin County Sardy Field,39.223202,-106.869003,KASE,ourairports_iata,America/Denver,USW00093073,0.77,primer_orden
+11603,EUG,"Eugene, OR",OR,EUG,138524,2016-01-01,2026-09-30,Mahlon Sweet Field,44.124599,-123.211998,KEUG,ourairports_iata,America/Los_Angeles,USW00024221,0.99,primer_orden
+14696,SBN,"South Bend, IN",IN,SBN,133450,2016-01-01,2026-09-30,South Bend International,41.708304,-86.316922,KSBN,ourairports_iata,America/Indiana/Indianapolis,USW00014848,0.13,primer_orden
+11624,EYW,"Key West, FL",FL,EYW,133233,2016-01-01,2026-09-30,Key West International,24.556119,-81.759579,KEYW,ourairports_iata,America/New_York,USW00012836,0.44,primer_orden
+12402,ITO,"Hilo, HI",HI,ITO,131079,2016-01-01,2026-09-30,Hilo International,19.72135,-155.045428,PHTO,ourairports_iata,Pacific/Honolulu,USW00021504,0.44,primer_orden
+12323,ILM,"Wilmington, NC",NC,ILM,128451,2016-01-01,2026-09-30,Wilmington International,34.272345,-77.905117,KILM,ourairports_iata,America/New_York,USW00013748,0.78,primer_orden
+10980,CHA,"Chattanooga, TN",TN,CHA,125947,2016-01-01,2026-09-30,Lovell Field,35.035301,-85.203796,KCHA,ourairports_iata,America/New_York,USW00013882,0.37,primer_orden
+12896,LBB,"Lubbock, TX",TX,LBB,123706,2016-01-01,2026-09-30,Lubbock Preston Smith International,33.663601,-101.822998,KLBB,ourairports_iata,America/Chicago,USW00023042,1.33,primer_orden
+11637,FAR,"Fargo, ND",ND,FAR,122244,2016-01-01,2026-09-30,Hector International,46.9207,-96.815804,KFAR,ourairports_iata,America/Chicago,USW00014914,0.48,primer_orden
+10868,CAE,"Columbia, SC",SC,CAE,121363,2016-01-01,2026-09-30,Columbia Metropolitan,33.938172,-81.123022,KCAE,ourairports_iata,America/New_York,USW00013883,1.24,primer_orden
+11823,FWA,"Fort Wayne, IN",IN,FWA,118700,2016-01-01,2026-09-30,Fort Wayne International,40.978896,-85.194465,KFWA,ourairports_iata,America/Indiana/Indianapolis,USW00014827,1.23,primer_orden
+10781,BTR,"Baton Rouge, LA",LA,BTR,117890,2016-01-01,2026-09-30,Baton Rouge Metropolitan/Ryan Field,30.533199,-91.149597,KBTR,ourairports_iata,America/Chicago,USW00013970,0.57,primer_orden
+14489,RDM,"Bend/Redmond, OR",OR,RDM,114444,2016-01-01,2026-09-30,Roberts Field,44.254101,-121.150002,KRDM,ourairports_iata,America/Los_Angeles,USW00024230,0.76,primer_orden
+14814,SHV,"Shreveport, LA",LA,SHV,113695,2016-01-01,2026-09-30,Shreveport Regional,32.444747,-93.826741,KSHV,ourairports_iata,America/Chicago,USW00013957,1.53,primer_orden
+12441,JAC,"Jackson, WY",WY,JAC,108717,2016-01-01,2026-09-30,Jackson Hole,43.6073,-110.737999,KJAC,ourairports_iata,America/Denver,USW00024166,0.9,primer_orden
+14082,PGD,"Punta Gorda, FL",FL,PGD,108220,2016-10-30,2026-09-30,Punta Gorda Airport,26.9202,-81.990501,KPGD,ourairports_iata,America/New_York,USW00012812,0.4,primer_orden
+13264,MFR,"Medford, OR",OR,MFR,106129,2016-01-01,2026-09-30,Rogue Valley International - Medford,42.374199,-122.873001,KMFR,ourairports_iata,America/Los_Angeles,USW00024225,0.33,primer_orden
+13230,MDT,"Harrisburg, PA",PA,MDT,105998,2016-01-01,2026-09-30,Harrisburg International,40.192838,-76.762333,KMDT,ourairports_iata,America/New_York,USW00014711,0.94,primer_orden
+12391,ISP,"Islip, NY",NY,ISP,105244,2016-01-01,2026-09-30,Long Island MacArthur,40.796324,-73.101703,KISP,ourairports_iata,America/New_York,USW00004781,0.27,primer_orden
+10408,ATW,"Appleton, WI",WI,ATW,104585,2016-01-01,2026-09-30,Appleton International,44.258515,-88.519,KATW,ourairports_iata,America/Chicago,USW00004825,0.93,primer_orden
+15249,TLH,"Tallahassee, FL",FL,TLH,102338,2016-01-01,2026-09-30,Tallahassee International,30.401209,-84.35433,KTLH,ourairports_iata,America/New_York,USW00093805,2.47,primer_orden
+15024,STT,"Charlotte Amalie, VI",VI,STT,101587,2016-01-01,2026-09-30,Cyril E King,18.337243,-64.973349,TIST,ourairports_iata,America/St_Thomas,VQW00011640,0.71,primer_orden
+10466,AZA,"Phoenix, AZ",AZ,AZA,101286,2018-01-01,2026-09-30,Mesa Gateway,33.3078,-111.654999,KIWA,ourairports_iata,America/Phoenix,USC00022782,12.43,cercana
+14252,PSC,"Pasco/Kennewick/Richland, WA",WA,PSC,99820,2016-01-01,2026-09-30,Tri Cities,46.264702,-119.119003,KPSC,ourairports_iata,America/Los_Angeles,USW00024163,0.53,primer_orden
+14457,RAP,"Rapid City, SD",SD,RAP,99152,2016-01-01,2026-09-30,Rapid City Regional,44.0452995300293,-103.05699920654297,KRAP,ourairports_iata,America/Denver,USW00024090,0.21,primer_orden
+10279,AMA,"Amarillo, TX",TX,AMA,97958,2016-01-01,2026-09-30,Rick Husband Amarillo International,35.217857,-101.706444,KAMA,ourairports_iata,America/Chicago,USW00023047,1.74,primer_orden
+14698,SBP,"San Luis Obispo, CA",CA,SBP,97209,2016-01-01,2026-09-30,San Luis Obispo County Regional,35.236801147499996,-120.641998291,KSBP,ourairports_iata,America/Los_Angeles,USW00093206,0.25,primer_orden
+12523,JNU,"Juneau, AK",AK,JNU,95726,2016-01-01,2026-09-30,Juneau International,58.354935,-134.574416,PAJN,ourairports_iata,America/Juneau,USW00025309,1.07,primer_orden
+10874,CAK,"Akron, OH",OH,CAK,94095,2016-01-01,2026-09-30,Akron-Canton Regional,40.916099548339844,-81.44219970703125,KCAK,ourairports_iata,America/New_York,USW00014895,0.24,primer_orden
+11977,GRB,"Green Bay, WI",WI,GRB,92105,2016-01-01,2026-09-30,Green Bay Austin Straubel International,44.483459,-88.130805,KGRB,ourairports_iata,America/Chicago,USW00014898,2.3,primer_orden
+10620,BIL,"Billings, MT",MT,BIL,87681,2016-01-01,2026-09-30,Billings Logan International,45.808932,-108.541242,KBIL,ourairports_iata,America/Denver,USW00024033,0.42,primer_orden
+15380,TVC,"Traverse City, MI",MI,TVC,86702,2016-01-01,2026-09-30,Cherry Capital,44.741402,-85.582199,KTVC,ourairports_iata,America/Detroit,USW00014850,1.17,primer_orden
+11140,CRP,"Corpus Christi, TX",TX,CRP,85885,2016-01-01,2026-09-30,Corpus Christi International,27.770399,-97.501198,KCRP,ourairports_iata,America/Chicago,USW00012924,1.81,primer_orden
+13486,MSO,"Missoula, MT",MT,MSO,85107,2016-01-01,2026-09-30,Missoula Montana,46.915816,-114.091107,KMSO,ourairports_iata,America/Denver,USW00024153,0.59,primer_orden
+13256,MFE,"Mission/McAllen/Edinburg, TX",TX,MFE,84554,2016-01-01,2026-09-30,McAllen International,26.176141,-98.237965,KMFE,ourairports_iata,America/Chicago,USW00012959,0.73,primer_orden
+14108,PIA,"Peoria, IL",IL,PIA,83864,2016-01-01,2026-09-30,General Downing - Peoria International,40.663841,-89.692631,KPIA,ourairports_iata,America/Chicago,USW00014842,0.82,primer_orden
+13367,MLI,"Moline, IL",IL,MLI,82408,2016-01-01,2026-09-30,Quad Cities International,41.448502,-90.5075,KMLI,ourairports_iata,America/Chicago,USW00014923,1.34,primer_orden
+13476,MRY,"Monterey, CA",CA,MRY,81737,2016-01-01,2026-09-30,Monterey Regional,36.586777,-121.844183,KMRY,ourairports_iata,America/Los_Angeles,USW00023259,0.58,primer_orden
+10135,ABE,"Allentown/Bethlehem/Easton, PA",PA,ABE,81222,2016-01-01,2026-09-30,Lehigh Valley International,40.651773,-75.442797,KABE,ourairports_iata,America/New_York,USW00014737,0.48,primer_orden
+11921,GJT,"Grand Junction, CO",CO,GJT,81093,2016-01-01,2026-09-30,Grand Junction Regional,39.126663,-108.529387,KGJT,ourairports_iata,America/Denver,USW00023066,1.31,primer_orden
+11630,FAI,"Fairbanks, AK",AK,FAI,80346,2016-01-01,2026-09-30,Fairbanks International,64.815102,-147.856003,PAFA,ourairports_iata,America/Anchorage,USW00026411,1.64,primer_orden
+13422,MOB,"Mobile, AL",AL,MOB,78272,2016-01-01,2026-09-30,Mobile Regional,30.6912,-88.242798,KMOB,ourairports_iata,America/Chicago,USW00013894,1.34,primer_orden
+11648,FCA,"Kalispell, MT",MT,FCA,77379,2016-01-01,2026-09-30,Glacier Park International,48.310501,-114.255997,KGPI,ourairports_iata,America/Denver,USC00244560,0.28,cercana
+12206,HRL,"Harlingen/San Benito, TX",TX,HRL,76798,2016-01-01,2026-09-30,Valley International,26.228500366210938,-97.65440368652344,KHRL,ourairports_iata,America/Chicago,USW00012904,0.23,primer_orden
+10627,BIS,"Bismarck/Mandan, ND",ND,BIS,76621,2016-01-01,2026-09-30,Bismarck Municipal,46.772734,-100.746874,KBIS,ourairports_iata,America/Chicago,USW00024011,1.07,primer_orden
+10208,AGS,"Augusta, GA",GA,AGS,72375,2016-01-01,2026-09-30,Augusta Regional at Bush Field,33.3699,-81.9645,KAGS,ourairports_iata,America/New_York,USW00003820,0.52,primer_orden
+10581,BGR,"Bangor, ME",ME,BGR,72253,2016-01-01,2026-09-30,Bangor International,44.806364,-68.826668,KBGR,ourairports_iata,America/New_York,USW00014606,1.15,primer_orden
+11973,GPT,"Gulfport/Biloxi, MS",MS,GPT,71893,2016-01-01,2026-09-30,Gulfport-Biloxi International,30.405582,-89.069836,KGPT,ourairports_iata,America/Chicago,USW00093874,1.28,primer_orden
+12951,LFT,"Lafayette, LA",LA,LFT,71671,2016-01-01,2026-09-30,Lafayette Regional Paul Fournet Field,30.205299,-91.987602,KLFT,ourairports_iata,America/Chicago,USW00013976,0.76,primer_orden
+11953,GNV,"Gainesville, FL",FL,GNV,69297,2016-01-01,2026-09-30,Gainesville Regional,29.6900997162,-82.2717971802,KGNV,ourairports_iata,America/New_York,USW00012816,0.45,primer_orden
+11413,DRO,"Durango, CO",CO,DRO,69143,2016-01-01,2026-09-30,Durango La Plata County,37.151501,-107.753998,KDRO,ourairports_iata,America/Denver,USW00093005,1.09,primer_orden
+12280,IDA,"Idaho Falls, ID",ID,IDA,69059,2016-01-01,2026-09-30,Idaho Falls Regional,43.514599,-112.070999,KIDA,ourairports_iata,America/Boise,USW00024145,0.72,primer_orden
+11721,FNT,"Flint, MI",MI,FNT,67833,2016-01-01,2026-09-30,Bishop International,42.969294,-83.743355,KFNT,ourairports_iata,America/Detroit,USW00014826,0.6,primer_orden
+14794,SGU,"St. George, UT",UT,SGU,67464,2016-01-01,2026-09-30,St George Regional,37.036389,-113.510306,KSGU,ourairports_iata,America/Denver,USC00427516,12.54,cercana
+11146,CRW,"Charleston/Dunbar, WV",WV,CRW,67402,2016-01-01,2026-09-30,West Virginia International Yeager,38.3731,-81.593201,KCRW,ourairports_iata,America/New_York,USW00013866,0.72,primer_orden
+10990,CHO,"Charlottesville, VA",VA,CHO,66281,2016-01-01,2026-09-30,Charlottesville Albemarle,38.13859939575195,-78.4529037475586,KCHO,ourairports_iata,America/New_York,USW00093736,0.22,primer_orden
+10158,ACY,"Atlantic City, NJ",NJ,ACY,63749,2016-01-01,2026-09-30,Atlantic City International,39.456201,-74.577511,KACY,ourairports_iata,America/New_York,USW00093730,1.03,primer_orden
+15023,STS,"Santa Rosa, CA",CA,STS,63273,2017-02-16,2026-09-30,Charles M. Schulz - Sonoma County,38.50899887,-122.8130035,KSTS,ourairports_iata,America/Los_Angeles,USW00023213,0.62,primer_orden
+11252,DAB,"Daytona Beach, FL",FL,DAB,61911,2016-01-01,2026-09-30,Daytona Beach International,29.18255,-81.059464,KDAB,ourairports_iata,America/New_York,USW00012834,1.56,primer_orden
+11503,EGE,"Eagle, CO",CO,EGE,59053,2016-01-01,2026-09-30,Eagle County Regional,39.64260101,-106.9179993,KEGE,ourairports_iata,America/Denver,USC00057618,27.64,cercana
+13277,MGM,"Montgomery, AL",AL,MGM,56597,2016-01-01,2026-09-30,Montgomery Regional,32.300598,-86.393997,KMGM,ourairports_iata,America/Chicago,USW00013895,1.27,primer_orden
+11612,EVV,"Evansville, IN",IN,EVV,55763,2016-01-01,2026-09-30,Evansville Regional,38.0369987488,-87.5324020386,KEVV,ourairports_iata,America/Chicago,USW00093817,2.14,primer_orden
+10561,BFL,"Bakersfield, CA",CA,BFL,54575,2016-01-01,2026-09-30,Meadows Field,35.433601,-119.056999,KBFL,ourairports_iata,America/Los_Angeles,USW00023155,0.17,primer_orden
+13360,MLB,"Melbourne, FL",FL,MLB,51485,2016-01-01,2026-09-30,Melbourne Orlando International,28.102009,-80.641088,KMLB,ourairports_iata,America/New_York,USW00012838,0.6,primer_orden
+12819,KTN,"Ketchikan, AK",AK,KTN,50350,2016-01-01,2026-09-30,Ketchikan International,55.35559845,-131.7140045,PAKT,ourairports_iata,America/Sitka,USW00025325,0.6,primer_orden
+15323,TRI,"Bristol/Johnson City/Kingsport, TN",TN,TRI,49796,2016-01-01,2026-09-30,Tri Cities,36.475201,-82.407401,KTRI,ourairports_iata,America/New_York,USW00013877,0.91,primer_orden
+11337,DLH,"Duluth, MN",MN,DLH,49746,2016-01-01,2026-09-30,Duluth International,46.841873,-92.198746,KDLH,ourairports_iata,America/Chicago,USW00014913,1.0,primer_orden
+13433,MOT,"Minot, ND",ND,MOT,49019,2016-01-01,2026-09-30,Minot International,48.25801,-101.279123,KMOT,ourairports_iata,America/Chicago,USW00024013,1.02,primer_orden
+10185,AEX,"Alexandria, LA",LA,AEX,48182,2016-01-01,2026-09-30,Alexandria International,31.325828,-92.546702,KAEX,ourairports_iata,America/Chicago,USW00093915,1.5,primer_orden
+10685,BMI,"Bloomington/Normal, IL",IL,BMI,47704,2016-01-01,2026-09-30,Central Il Regional Airport at Bloomington,40.4771,-88.915901,KBMI,ourairports_iata,America/Chicago,USW00054831,2.97,primer_orden
+12884,LAN,"Lansing, MI",MI,LAN,47612,2016-01-01,2026-09-30,Capital Region International,42.777582,-84.585721,KLAN,ourairports_iata,America/Detroit,USW00014836,1.15,primer_orden
+13377,MLU,"Monroe, LA",LA,MLU,47217,2016-01-01,2026-09-30,Monroe Regional,32.510899,-92.037697,KMLU,ourairports_iata,America/Chicago,USW00013942,0.89,primer_orden
+11982,GRK,"Killeen, TX",TX,GRK,47169,2016-01-01,2026-09-30,Robert Gray AAF,31.0672,-97.828903,KGRK,ourairports_iata,America/Chicago,USW00003902,0.42,primer_orden
+14574,ROA,"Roanoke, VA",VA,ROA,46955,2016-01-01,2026-09-30,Roanoke Blacksburg Regional,37.3255,-79.975403,KROA,ourairports_iata,America/New_York,USW00013741,0.94,primer_orden
+13502,MTJ,"Montrose/Delta, CO",CO,MTJ,46656,2016-01-01,2026-09-30,Montrose Regional,38.5098,-107.893997,KMTJ,ourairports_iata,America/Denver,USW00093013,0.61,primer_orden
+12003,GTF,"Great Falls, MT",MT,GTF,46646,2016-01-01,2026-09-30,Great Falls International,47.481998,-111.371002,KGTF,ourairports_iata,America/Denver,USW00024143,1.31,primer_orden
+14674,SAF,"Santa Fe, NM",NM,SAF,45330,2016-01-01,2026-09-30,Santa Fe Regional,35.6171,-106.088997,KSAF,ourairports_iata,America/Denver,USW00023049,0.93,primer_orden
+10434,AVP,"Scranton/Wilkes-Barre, PA",PA,AVP,45039,2016-01-01,2026-09-30,Wilkes Barre Scranton International,41.337064,-75.724232,KAVP,ourairports_iata,America/New_York,USW00014777,0.4,primer_orden
+14633,RST,"Rochester, MN",MN,RST,44474,2016-01-03,2026-09-30,Rochester International,43.908298,-92.5,KRST,ourairports_iata,America/Chicago,USW00014925,0.81,primer_orden
+11641,FAY,"Fayetteville, NC",NC,FAY,44090,2016-01-01,2026-09-30,Fayetteville Regional/Grannis Field,34.991199,-78.880302,KFAY,ourairports_iata,America/New_York,USW00093740,0.2,primer_orden
+10732,BQN,"Aguadilla, PR",PR,BQN,43493,2016-01-01,2026-09-30,Rafael Hernandez,18.4949,-67.129402,TJBQ,ourairports_iata,America/Puerto_Rico,RQC00664702,8.75,cercana
+10666,BLI,"Bellingham, WA",WA,BLI,43198,2016-01-01,2026-09-30,Bellingham International,48.79280090332031,-122.53800201416016,KBLI,ourairports_iata,America/Los_Angeles,USW00024217,0.74,primer_orden
+13184,MBS,"Saginaw/Bay City/Midland, MI",MI,MBS,42948,2016-01-01,2026-09-30,MBS International,43.533181,-84.083104,KMBS,ourairports_iata,America/Detroit,USW00014845,0.58,primer_orden
+15356,TTN,"Trenton, NJ",NJ,TTN,42600,2016-01-01,2026-09-30,Trenton Mercer,40.276699,-74.813499,KTTN,ourairports_iata,America/New_York,USW00014792,0.2,primer_orden
+13029,LNK,"Lincoln, NE",NE,LNK,41530,2016-01-01,2026-09-30,Lincoln Airport,40.844882,-96.76178,KLNK,ourairports_iata,America/Chicago,USW00014939,0.41,primer_orden
+13061,LRD,"Laredo, TX",TX,LRD,39616,2016-01-01,2026-09-30,Laredo International,27.5438,-99.461601,KLRD,ourairports_iata,America/Chicago,USW00012907,1.27,primer_orden
+10469,AZO,"Kalamazoo, MI",MI,AZO,39374,2016-01-01,2026-09-30,Kalamazoo/Battle Creek International,42.232105,-85.549637,KAZO,ourairports_iata,America/Detroit,USW00094815,0.51,primer_orden
+12094,HDN,"Hayden, CO",CO,HDN,38935,2016-01-01,2026-09-30,Yampa Valley,40.481201,-107.218002,KHDN,ourairports_iata,America/Denver,USW00024046,25.9,primer_orden
+13795,OAJ,"Jacksonville/Camp Lejeune, NC",NC,OAJ,38743,2016-01-01,2026-09-30,Albert J Ellis,34.829201,-77.612099,KOAJ,ourairports_iata,America/New_York,USC00316422,14.07,cercana
+15041,SUN,"Sun Valley/Hailey/Ketchum, ID",ID,SUN,38307,2016-01-01,2026-09-30,Friedman Memorial,43.50439835,-114.2959976,KSUN,ourairports_iata,America/Boise,USC00100774,5.18,cercana
+10747,BRO,"Brownsville, TX",TX,BRO,37773,2016-01-01,2026-09-30,Brownsville South Padre Island International,25.907238,-97.425235,KBRO,ourairports_iata,America/Chicago,USW00012919,1.17,primer_orden
+11695,FLG,"Flagstaff, AZ",AZ,FLG,37409,2016-01-01,2026-09-30,Flagstaff Pulliam,35.139757,-111.669826,KFLG,ourairports_iata,America/Phoenix,USW00003103,0.58,primer_orden
+12124,HHH,"Hilton Head, SC",SC,HHH,36772,2018-07-05,2026-09-30,Hilton Head Airport,32.2244,-80.697502,KHXD,ourairports_iata,America/New_York,USW00003822,48.61,primer_orden
+10157,ACV,"Arcata/Eureka, CA",CA,ACV,36263,2016-01-01,2026-09-30,California Redwood Coast Humboldt County,40.978101,-124.109,KACV,ourairports_iata,America/Los_Angeles,USW00024283,0.36,primer_orden
+11111,COU,"Columbia, MO",MO,COU,36221,2017-03-05,2026-09-30,Columbia Regional,38.8181,-92.219597,KCOU,ourairports_iata,America/Chicago,USW00003945,0.44,primer_orden
+16218,YUM,"Yuma, AZ",AZ,YUM,35737,2016-01-01,2026-09-30,Yuma MCAS/Yuma International,32.650938,-114.609375,KNYL,ourairports_iata,America/Phoenix,USW00003145,0.69,primer_orden
+10136,ABI,"Abilene, TX",TX,ABI,34841,2016-06-05,2026-09-30,Abilene Regional,32.4113006592,-99.68190002440001,KABI,ourairports_iata,America/Chicago,USW00013962,0.08,primer_orden
+11122,CPR,"Casper, WY",WY,CPR,33260,2016-01-01,2026-09-30,Casper/Natrona County International,42.907381,-106.461609,KCPR,ourairports_iata,America/Denver,USW00024089,1.45,primer_orden
+12156,HLN,"Helena, MT",MT,HLN,32785,2016-01-01,2026-09-30,Helena Regional,46.6068,-111.983002,KHLN,ourairports_iata,America/Denver,USW00024144,0.54,primer_orden
+11203,CWA,"Mosinee, WI",WI,CWA,32488,2016-01-01,2026-09-30,Central Wisconsin,44.777448,-89.670238,KCWA,ourairports_iata,America/Chicago,USW00014897,17.06,primer_orden
+11067,CMI,"Champaign/Urbana, IL",IL,CMI,31064,2018-01-01,2026-09-30,University of Illinois/Willard,40.039819,-88.276249,KCMI,ourairports_iata,America/Chicago,USW00094870,0.82,primer_orden
+11898,GFK,"Grand Forks, ND",ND,GFK,31048,2016-01-01,2026-09-30,Grand Forks International,47.949299,-97.176102,KGFK,ourairports_iata,America/Chicago,USW00014916,0.89,primer_orden
+11049,CLL,"College Station/Bryan, TX",TX,CLL,30906,2016-01-01,2026-09-30,Easterwood Field,30.5886,-96.3638,KCLL,ourairports_iata,America/Chicago,USW00003904,0.29,primer_orden
+11778,FSM,"Fort Smith, AR",AR,FSM,29488,2016-01-01,2026-09-30,Fort Smith Regional,35.336601,-94.367401,KFSM,ourairports_iata,America/Chicago,USW00013964,0.41,primer_orden
+13076,LSE,"La Crosse, WI",WI,LSE,29047,2016-01-01,2026-09-30,La Crosse Regional,43.879002,-91.256699,KLSE,ourairports_iata,America/Chicago,USW00014920,0.29,primer_orden
+14487,RDD,"Redding, CA",CA,RDD,28556,2016-01-01,2026-09-30,Redding Regional,40.50899887,-122.2929993,KRDD,ourairports_iata,America/Los_Angeles,USW00024257,0.75,primer_orden
+12915,LCH,"Lake Charles, LA",LA,LCH,27912,2016-01-01,2026-09-30,Lake Charles Regional,30.126100540161133,-93.22329711914062,KLCH,ourairports_iata,America/Chicago,USW00003937,0.73,primer_orden
+14828,SIT,"Sitka, AK",AK,SIT,27808,2016-01-01,2026-09-30,Sitka Rocky Gutierrez,57.04710006713867,-135.36199951171875,PASI,ourairports_iata,America/Sitka,USW00025333,0.3,primer_orden
+14842,SJT,"San Angelo, TX",TX,SJT,27739,2016-03-03,2026-09-30,San Angelo Regional/Mathis Field,31.35770034790039,-100.49600219726562,KSJT,ourairports_iata,America/Chicago,USW00023034,1.56,primer_orden
+10154,ACK,"Nantucket, MA",MA,ACK,27444,2016-05-04,2026-09-30,Nantucket Memorial,41.25310135,-70.06020355,KACK,ourairports_iata,America/New_York,USW00014756,0.16,primer_orden
+10155,ACT,"Waco, TX",TX,ACT,27323,2016-01-01,2026-09-30,Waco Regional,31.611299514770508,-97.23049926757812,KACT,ourairports_iata,America/Chicago,USW00013959,0.78,primer_orden
+13290,MHK,"Manhattan/Ft. Riley, KS",KS,MHK,27043,2016-06-01,2026-09-30,Manhattan Regional,39.14099884033203,-96.6707992553711,KMHK,ourairports_iata,America/Chicago,USW00003936,1.01,primer_orden
+14314,PVU,"Provo, UT",UT,PVU,26832,2018-01-01,2026-09-30,Provo Municipal,40.218894,-111.722445,KPVU,ourairports_iata,America/Denver,USC00427061,0.55,cercana
+14004,PAE,"Everett, WA",WA,PAE,24727,2019-03-31,2026-09-30,Seattle Paine Field International,47.9063,-122.281998,KPAE,ourairports_iata,America/Los_Angeles,USW00024222,1.89,primer_orden
+15027,STX,"Christiansted, VI",VI,STX,24650,2016-01-01,2026-09-30,Henry E. Rohlsen,17.701413,-64.802608,TISX,ourairports_iata,America/St_Thomas,VQW00011624,1.07,primer_orden
+13459,MQT,"Marquette, MI",MI,MQT,23694,2016-01-01,2026-09-30,Marquette Sawyer Regional,46.351498,-87.395884,KSAW,ourairports_iata,America/Detroit,USW00014838,21.64,primer_orden
+12891,LAW,"Lawton/Fort Sill, OK",OK,LAW,23381,2016-01-01,2026-09-30,Lawton-Fort Sill Regional,34.567699,-98.416603,KLAW,ourairports_iata,America/Chicago,USW00003950,1.1,primer_orden
+15411,TYR,"Tyler, TX",TX,TYR,22660,2016-01-01,2026-09-30,Tyler Pounds Regional,32.35409927368164,-95.40239715576172,KTYR,ourairports_iata,America/Chicago,USW00013972,0.52,primer_orden
+14952,SPI,"Springfield, IL",IL,SPI,22337,2016-01-01,2026-09-30,Abraham Lincoln Capital,39.844101,-89.677902,KSPI,ourairports_iata,America/Chicago,USW00093822,0.53,primer_orden
+16869,XWA,"Williston, ND",ND,XWA,22312,2019-10-10,2026-09-30,Williston Basin International,48.260863,-103.75116,KXWA,ourairports_iata,America/Chicago,USC00329430,13.76,cercana
+13933,ORH,"Worcester, MA",MA,ORH,21568,2016-01-01,2026-09-28,Worcester Regional,42.2673,-71.875702,KORH,ourairports_iata,America/New_York,USW00094746,0.42,primer_orden
+14588,ROW,"Roswell, NM",NM,ROW,21446,2016-01-09,2026-09-30,Roswell Air Center,33.301601,-104.530998,KROW,ourairports_iata,America/Denver,USW00023009,2.22,primer_orden
+11537,ELM,"Elmira/Corning, NY",NY,ELM,21402,2016-01-01,2026-09-30,Elmira/Corning Regional,42.1599006652832,-76.8916015625,KELM,ourairports_iata,America/New_York,USW00014748,0.99,primer_orden
+11150,CSG,"Columbus, GA",GA,CSG,21253,2016-01-01,2026-09-06,Columbus Airport,32.516415,-84.939602,KCSG,ourairports_iata,America/New_York,USW00093842,0.24,primer_orden
+14711,SCE,"State College, PA",PA,SCE,21049,2016-01-01,2026-09-30,State College Regional,40.849374,-77.84852,KUNV,ourairports_iata,America/New_York,USC00368449,6.43,cercana
+11617,EWN,"New Bern/Morehead/Beaufort, NC",NC,EWN,20500,2016-01-01,2026-09-30,Coastal Carolina Regional,35.0730018616,-77.04290008539999,KEWN,ourairports_iata,America/New_York,USW00093719,0.69,primer_orden
+10676,BLV,"Belleville, IL",IL,BLV,20384,2018-01-01,2026-09-30,Scott AFB MidAmerica St Louis,38.5452,-89.835197,KBLV,ourairports_iata,America/Chicago,USW00003960,27.33,primer_orden
+14150,PLN,"Pellston, MI",MI,PLN,19856,2016-01-01,2026-09-30,Pellston Regional Emmet County,45.57089996,-84.79669952,KPLN,ourairports_iata,America/Detroit,USW00014841,0.78,primer_orden
+11308,DHN,"Dothan, AL",AL,DHN,19704,2016-01-01,2026-01-30,Dothan Regional,31.321300506591797,-85.44960021972656,KDHN,ourairports_iata,America/Chicago,USW00013839,0.71,primer_orden
+14098,PHF,"Newport News/Williamsburg, VA",VA,PHF,19361,2016-01-01,2025-12-19,Newport News/Williamsburg International,37.131901,-76.492996,KPHF,ourairports_iata,America/New_York,USW00093741,0.09,primer_orden
+15070,SWF,"Newburgh/Poughkeepsie, NY",NY,SWF,19210,2016-01-01,2026-09-28,New York Stewart International,41.50421,-74.108901,KSWF,ourairports_iata,America/New_York,USW00004789,12.96,primer_orden
+15389,TWF,"Twin Falls, ID",ID,TWF,19055,2016-01-01,2026-09-30,Joslin Field - Magic Valley Regional,42.4818,-114.487999,KTWF,ourairports_iata,America/Boise,USW00094178,0.93,primer_orden
+15401,TXK,"Texarkana, AR",AR,TXK,18819,2016-01-01,2026-09-30,Texarkana Regional-Webb Field,33.453701,-93.990997,KTXK,ourairports_iata,America/Chicago,USW00013977,0.4,primer_orden
+12917,LCK,"Columbus, OH",OH,LCK,18687,2018-01-01,2026-09-30,Rickenbacker International,39.813801,-82.927803,KLCK,ourairports_iata,America/New_York,USW00014821,20.13,primer_orden
+14960,SPS,"Wichita Falls, TX",TX,SPS,18612,2016-03-02,2026-09-30,Sheppard AFB/Wichita Falls Municipal,33.9888,-98.491898,KSPS,ourairports_iata,America/Chicago,USW00013966,1.14,primer_orden
+12007,GTR,"Columbus, MS",MS,GTR,18314,2016-01-01,2026-09-30,Golden Triangle Regional,33.450298,-88.5914,KGTR,ourairports_iata,America/Chicago,USC00228374,17.82,cercana
+13127,LWS,"Lewiston, ID",ID,LWS,18255,2016-01-01,2026-09-30,Lewiston Nez Perce County,46.3745002746582,-117.01499938964844,KLWS,ourairports_iata,America/Los_Angeles,USW00024149,0.03,primer_orden
+11980,GRI,"Grand Island, NE",NE,GRI,18183,2016-07-05,2026-09-30,Central Nebraska Regional,40.967498779296875,-98.30960083007812,KGRI,ourairports_iata,America/Chicago,USW00014935,0.74,primer_orden
+12519,JMS,"Jamestown, ND",ND,JMS,18085,2016-01-01,2026-09-30,Jamestown Regional,46.92969894,-98.67819977,KJMS,ourairports_iata,America/Chicago,USW00014919,0.74,primer_orden
+10146,ABY,"Albany, GA",GA,ABY,17784,2016-01-01,2025-12-19,Southwest Georgia Regional,31.532946,-84.196215,KABY,ourairports_iata,America/New_York,USW00013869,0.39,primer_orden
+14520,RHI,"Rhinelander, WI",WI,RHI,17589,2016-01-01,2026-09-30,Rhinelander/Oneida County,45.63119888305664,-89.46749877929688,KRHI,ourairports_iata,America/Chicago,USW00004803,1.17,primer_orden
+12898,LBE,"Latrobe, PA",PA,LBE,17422,2016-01-01,2026-05-01,Arnold Palmer Regional,40.275902,-79.4048,KLBE,ourairports_iata,America/New_York,USC00362183,16.5,cercana
+14113,PIH,"Pocatello, ID",ID,PIH,17113,2016-01-01,2026-09-30,Pocatello Regional,42.9098014831543,-112.59600067138672,KPIH,ourairports_iata,America/Boise,USW00024156,2.23,primer_orden
+13241,MEI,"Meridian, MS",MS,MEI,17096,2016-01-01,2026-09-30,Key Field,32.3326,-88.7519,KMEI,ourairports_iata,America/Chicago,USW00013865,0.26,primer_orden
+15607,VLD,"Valdosta, GA",GA,VLD,16796,2016-01-01,2024-12-31,Valdosta Regional,30.782499313354492,-83.27670288085938,KVLD,ourairports_iata,America/New_York,USW00093845,0.73,primer_orden
+15295,TOL,"Toledo, OH",OH,TOL,16757,2017-04-04,2026-09-30,Eugene F Kranz Toledo Express,41.5868,-83.8078,KTOL,ourairports_iata,America/New_York,USW00094830,0.21,primer_orden
+11865,GCC,"Gillette, WY",WY,GCC,16600,2016-01-01,2026-09-30,Northeast Wyoming Regional,44.3489,-105.539001,KGCC,ourairports_iata,America/Denver,USW00094023,1.05,primer_orden
+12544,USA,"Concord, NC",NC,USA,16578,2018-01-01,2026-09-28,Concord Padgett Regional,35.387798,-80.709099,KJQF,ourairports_iata,America/New_York,USW00013881,28.87,primer_orden
+10551,BET,"Bethel, AK",AK,BET,16464,2016-01-01,2026-09-30,Bethel Airport,60.77980042,-161.8379974,PABE,ourairports_iata,America/Anchorage,USW00026615,0.74,primer_orden
+13541,MVY,"Martha's Vineyard, MA",MA,MVY,16380,2016-05-12,2026-09-30,Martha's Vineyard Airport,41.3931007385,-70.6143035889,KMVY,ourairports_iata,America/New_York,USW00094724,0.12,primer_orden
+12255,HYS,"Hays, KS",KS,HYS,16376,2016-01-01,2026-09-30,Hays Regional,38.844521,-99.273148,KHYS,ourairports_iata,America/Chicago,USC00143523,4.53,cercana
+10731,BQK,"Brunswick, GA",GA,BQK,16084,2016-01-01,2026-01-31,Brunswick Golden Isles,31.258801,-81.466499,KBQK,ourairports_iata,America/New_York,USC00091340,10.64,cercana
+10170,ADQ,"Kodiak, AK",AK,ADQ,15901,2016-01-01,2026-09-30,Kodiak Airport,57.75,-152.4940033,PADQ,ourairports_iata,America/Anchorage,USW00025501,0.36,primer_orden
+10141,ABR,"Aberdeen, SD",SD,ABR,15776,2016-01-01,2026-09-30,Aberdeen Regional,45.449100494384766,-98.42179870605469,KABR,ourairports_iata,America/Chicago,USW00014929,1.0,primer_orden
+11076,CMX,"Hancock/Houghton, MI",MI,CMX,15720,2016-01-01,2026-09-30,Houghton County Memorial,47.168399810791016,-88.48909759521484,KCMX,ourairports_iata,America/Detroit,USW00014858,0.69,primer_orden
+10631,BJI,"Bemidji, MN",MN,BJI,15634,2016-01-01,2026-09-30,Bemidji Regional,47.50939941,-94.93370056,KBJI,ourairports_iata,America/Chicago,USC00211374,27.71,cercana
+15048,SUX,"Sioux City, IA",IA,SUX,15620,2017-05-05,2026-09-30,Sioux Gateway Brig Gen Bud Day Field,42.397605,-96.382237,KSUX,ourairports_iata,America/Chicago,USW00014943,0.7,primer_orden
+14256,PSG,"Petersburg, AK",AK,PSG,15589,2016-01-01,2026-09-30,Petersburg James A Johnson,56.80170059,-132.9450073,PAPG,ourairports_iata,America/Sitka,USW00025329,0.64,primer_orden
+15841,WRG,"Wrangell, AK",AK,WRG,15588,2016-01-01,2026-09-30,Wrangell Airport,56.48429871,-132.3699951,PAWG,ourairports_iata,America/Sitka,USC00509919,1.63,cercana
+15991,YAK,"Yakutat, AK",AK,YAK,15564,2016-01-02,2026-09-30,Yakutat Airport,59.508717,-139.660435,PAYA,ourairports_iata,America/Yakutat,USW00025339,0.72,primer_orden
+10926,CDV,"Cordova, AK",AK,CDV,15564,2016-01-02,2026-09-30,Merle K Mudhole Smith,60.491798,-145.477997,PACV,ourairports_iata,America/Anchorage,USW00026410,1.95,primer_orden
+14254,PSE,"Ponce, PR",PR,PSE,15562,2016-01-01,2026-09-30,Mercedita,18.008301,-66.563004,TJPS,ourairports_iata,America/Puerto_Rico,RQC00667292,4.44,cercana
+11013,CIU,"Sault Ste. Marie, MI",MI,CIU,15562,2016-01-01,2026-09-30,Chippewa County International,46.242038,-84.462082,KCIU,ourairports_iata,America/Detroit,USW00014847,27.64,primer_orden
+12511,JLN,"Joplin, MO",MO,JLN,15249,2016-01-01,2026-09-30,Joplin Regional,37.151798,-94.498299,KJLN,ourairports_iata,America/Chicago,USW00013987,0.27,primer_orden
+10728,BPT,"Beaumont/Port Arthur, TX",TX,BPT,15142,2016-01-01,2026-09-30,Jack Brooks Regional,29.9508,-94.020699,KBPT,ourairports_iata,America/Chicago,USW00012917,0.53,primer_orden
+12335,IMT,"Iron Mountain/Kingsfd, MI",MI,IMT,15120,2016-01-01,2026-09-30,Ford,45.81911,-88.114557,KIMT,ourairports_iata,America/Menominee,USW00094893,0.66,primer_orden
+11097,COD,"Cody, WY",WY,COD,14857,2016-01-01,2026-09-30,Yellowstone Regional,44.520199,-109.024002,KCOD,ourairports_iata,America/Denver,USC00481840,7.19,cercana
+14025,PBG,"Plattsburgh, NY",NY,PBG,14856,2016-01-01,2026-09-28,Plattsburgh International,44.650902,-73.468102,KPBG,ourairports_iata,America/New_York,USW00004742,0.15,primer_orden
+10779,BTM,"Butte, MT",MT,BTM,14529,2016-01-01,2026-09-30,Bert Mooney,45.95479965209961,-112.49700164794922,KBTM,ourairports_iata,America/Denver,USW00024135,1.12,primer_orden
+11905,GGG,"Longview, TX",TX,GGG,14467,2016-03-03,2026-09-30,East Texas Regional,32.38399887084961,-94.71150207519531,KGGG,ourairports_iata,America/Chicago,USW00003901,0.79,primer_orden
+12129,HIB,"Hibbing, MN",MN,HIB,14445,2016-01-01,2026-09-30,Range Regional,47.384831,-92.836905,KHIB,ourairports_iata,America/Chicago,USW00094931,0.6,primer_orden
+14109,PIB,"Hattiesburg/Laurel, MS",MS,PIB,13991,2016-01-01,2026-09-30,Hattiesburg-Laurel Regional,31.4671,-89.337097,KPIB,ourairports_iata,America/Chicago,USW00053808,0.36,primer_orden
+12016,GUM,"Guam, TT",TT,GUM,13909,2016-01-01,2026-09-30,Guam International,13.485,144.797282,PGUM,ourairports_iata,Pacific/Guam,GQW00041406,5.76,primer_orden
+14877,SLN,"Salina, KS",KS,SLN,13904,2018-04-09,2026-09-30,Salina Regional,38.79100036621094,-97.6521987915039,KSLN,ourairports_iata,America/Chicago,USW00003919,1.4,primer_orden
+11587,ESC,"Escanaba, MI",MI,ESC,13867,2016-01-01,2026-09-30,Delta County,45.723199,-87.088623,KESC,ourairports_iata,America/Detroit,USC00203078,46.16,cercana
+14512,RFD,"Rockford, IL",IL,RFD,13865,2018-01-01,2026-09-30,Chicago/Rockford International,42.1954,-89.097198,KRFD,ourairports_iata,America/Chicago,USW00094822,0.4,primer_orden
+12397,ITH,"Ithaca/Cortland, NY",NY,ITH,13836,2016-01-01,2025-03-23,Ithaca Tompkins International,42.49100112915039,-76.4583969116211,KITH,ourairports_iata,America/New_York,USW00064758,18.31,primer_orden
+10739,BRD,"Brainerd, MN",MN,BRD,13806,2016-01-01,2026-09-30,Brainerd Lakes Regional,46.402861,-94.129727,KBRD,ourairports_iata,America/Chicago,USW00094938,0.22,primer_orden
+11867,GCK,"Garden City, KS",KS,GCK,13799,2016-06-01,2026-09-30,Garden City Regional,37.9275016785,-100.723999023,KGCK,ourairports_iata,America/Chicago,USW00023064,0.62,primer_orden
+14709,SCC,"Deadhorse, AK",AK,SCC,13730,2016-01-01,2026-09-30,Deadhorse Airport,70.19470215,-148.4649963,PASC,ourairports_iata,America/Anchorage,USW00027406,0.67,primer_orden
+11447,DVL,"Devils Lake, ND",ND,DVL,13717,2016-01-01,2026-09-30,Devils Lake Regional,48.115454,-98.908796,KDVL,ourairports_iata,America/Chicago,,,
+12012,GUC,"Gunnison, CO",CO,GUC,13691,2016-01-01,2026-09-30,Gunnison-Crested Butte Regional,38.534672,-106.934566,KGUC,ourairports_iata,America/Denver,USC00053662,3.02,cercana
+12343,INL,"International Falls, MN",MN,INL,13617,2016-01-01,2026-09-30,Falls International Einarson Field,48.566200256347656,-93.4030990600586,KINL,ourairports_iata,America/Chicago,USW00014918,0.94,primer_orden
+12888,LAR,"Laramie, WY",WY,LAR,13354,2016-01-01,2026-09-30,Laramie Regional,41.31209945678711,-105.67500305175781,KLAR,ourairports_iata,America/Denver,USW00024022,0.51,primer_orden
+10918,CDC,"Cedar City, UT",UT,CDC,13279,2016-01-01,2026-09-30,Cedar City Regional,37.70100021362305,-113.0989990234375,KCDC,ourairports_iata,America/Denver,USW00093129,0.66,primer_orden
+14543,RKS,"Rock Springs, WY",WY,RKS,13188,2016-01-01,2026-09-30,Southwest Wyoming Regional,41.5942,-109.065001,KRKS,ourairports_iata,America/Denver,USW00024027,1.02,primer_orden
+10333,APN,"Alpena, MI",MI,APN,13080,2016-01-01,2026-09-30,Alpena County Regional,45.0780983,-83.56030273,KAPN,ourairports_iata,America/Detroit,USW00094849,0.78,primer_orden
+14237,PRC,"Prescott, AZ",AZ,PRC,12537,2018-08-29,2026-09-30,Prescott Regional Ernest A Love Field,34.653502,-112.419883,KPRC,ourairports_iata,America/Phoenix,USW00023184,0.52,primer_orden
+15074,SWO,"Stillwater, OK",OK,SWO,12489,2017-12-06,2026-09-30,Stillwater Regional,36.162132,-97.085581,KSWO,ourairports_iata,America/Chicago,USW00003965,0.35,primer_orden
+10577,BGM,"Binghamton, NY",NY,BGM,12476,2016-01-01,2026-09-30,Greater Binghamton/Edwin A. Link Field,42.20869827,-75.97979736,KBGM,ourairports_iata,America/New_York,USW00004725,1.08,primer_orden
+11577,ERI,"Erie, PA",PA,ERI,12379,2016-01-01,2026-09-30,Erie International/Tom Ridge Field,42.083127,-80.173867,KERI,ourairports_iata,America/New_York,USW00014860,0.76,primer_orden
+13873,OME,"Nome, AK",AK,OME,12297,2016-01-01,2026-09-30,Nome Airport,64.51219940185547,-165.44500732421875,PAOM,ourairports_iata,America/Nome,USW00026617,0.27,primer_orden
+13970,OTZ,"Kotzebue, AK",AK,OTZ,12270,2016-01-01,2026-09-30,Ralph Wien Memorial,66.88469696,-162.598999,PAOT,ourairports_iata,America/Nome,USW00026616,0.35,primer_orden
+14006,PAH,"Paducah, KY",KY,PAH,11938,2016-01-01,2026-09-30,Barkley Regional,37.06079864501953,-88.7738037109375,KPAH,ourairports_iata,America/Chicago,USW00003816,0.85,primer_orden
+11525,EKO,"Elko, NV",NV,EKO,11763,2016-01-01,2026-09-30,Elko Regional,40.82490158081055,-115.79199981689453,KEKO,ourairports_iata,America/Los_Angeles,USW00024121,0.48,primer_orden
+11471,EAU,"Eau Claire, WI",WI,EAU,11700,2016-01-01,2026-09-30,Chippewa Valley Regional,44.86579895019531,-91.48429870605469,KEAU,ourairports_iata,America/Chicago,USW00014991,0.32,primer_orden
+10754,BRW,"Barrow, AK",AK,BRW,11619,2016-01-01,2026-09-30,Wiley Post/Will Rogers Memorial,71.285402,-156.766008,PABR,ourairports_iata,America/Anchorage,USW00027502,0.96,primer_orden
+14716,SCK,"Stockton, CA",CA,SCK,11467,2018-01-01,2026-09-28,Stockton Metro,37.893279,-121.238079,KSCK,ourairports_iata,America/Los_Angeles,USW00023237,1.09,primer_orden
+12899,LBF,"North Platte, NE",NE,LBF,11198,2018-02-01,2026-09-30,North Platte Regional Airport Lee Bird Field,41.12620163,-100.6839981,KLBF,ourairports_iata,America/Chicago,USW00024023,1.35,primer_orden
+11027,CKB,"Clarksburg/Fairmont, WV",WV,CKB,11100,2017-11-01,2026-09-30,North Central West Virginia,39.2966,-80.228104,KCKB,ourairports_iata,America/New_York,USW00003802,0.72,primer_orden
+10558,BFF,"Scottsbluff, NE",NE,BFF,11099,2016-05-26,2026-09-30,Scottsbluff W Neb Regional Wm B Heilig Field,41.87400055,-103.5960007,KBFF,ourairports_iata,America/Denver,USW00024028,0.43,primer_orden
+12265,IAG,"Niagara Falls, NY",NY,IAG,10867,2016-01-01,2026-09-28,Niagara Falls International,43.1073,-78.946198,KIAG,ourairports_iata,America/New_York,USW00014733,24.5,primer_orden
+12177,HOB,"Hobbs, NM",NM,HOB,10687,2016-01-01,2026-09-30,Lea County Regional,32.6875,-103.217003,KHOB,ourairports_iata,America/Denver,USC00294028,0.77,cercana
+12902,LBL,"Liberal, KS",KS,LBL,10593,2018-02-06,2026-09-30,Liberal Mid-America Regional,37.0442009,-100.9599991,KLBL,ourairports_iata,America/Chicago,USC00144695,4.94,cercana
+11288,DEC,"Decatur, IL",IL,DEC,10020,2020-03-05,2026-09-30,Decatur Airport,39.834598541259766,-88.8656997680664,KDEC,ourairports_iata,America/Chicago,USW00003887,0.68,primer_orden
+12389,ISN,"Williston, ND",ND,ISN,9660,2016-01-01,2019-10-09,Sloulin Field International,48.1781,-103.6422,KISN,"manual (Sloulin Field, cerrado en 2019)",America/Chicago,USC00329430,8.37,cercana
+12223,HTS,"Ashland, WV",WV,HTS,9493,2018-01-01,2026-09-28,Tri-State/Milton J. Ferguson Field,38.366699,-82.557999,KHTS,ourairports_iata,America/New_York,USW00003860,0.33,primer_orden
+13344,MKG,"Muskegon, MI",MI,MKG,9238,2016-01-01,2022-09-30,Muskegon County,43.169498,-86.238197,KMKG,ourairports_iata,America/Detroit,USW00014840,0.21,primer_orden
+14812,SHR,"Sheridan, WY",WY,SHR,8993,2020-01-12,2026-09-30,Sheridan County,44.76919937133789,-106.9800033569336,KSHR,ourairports_iata,America/Denver,USW00024029,1.09,primer_orden
+11468,EAR,"Kearney, NE",NE,EAR,8982,2018-09-05,2026-09-30,Kearney Regional,40.727001,-99.006798,KEAR,ourairports_iata,America/Chicago,USW00014905,0.9,primer_orden
+10268,ALO,"Waterloo, IA",IA,ALO,8962,2017-04-04,2026-09-30,Waterloo Regional,42.557098388671875,-92.40029907226562,KALO,ourairports_iata,America/Chicago,USW00094910,0.31,primer_orden
+12559,JST,"Johnstown, PA",PA,JST,8253,2020-12-03,2026-09-30,John Murtha Johnstown-Cambria County,40.31610107421875,-78.83390045166016,KJST,ourairports_iata,America/New_York,USW00004726,0.29,primer_orden
+11283,DDC,"Dodge City, KS",KS,DDC,8191,2020-02-13,2026-09-30,Dodge City Regional,37.76340103149414,-99.9655990600586,KDDC,ourairports_iata,America/Chicago,USW00013985,0.41,primer_orden
+11233,CYS,"Cheyenne, WY",WY,CYS,7815,2018-11-04,2026-09-30,Cheyenne Regional/Jerry Olson Field,41.155701,-104.811997,KCYS,ourairports_iata,America/Denver,USW00024018,0.65,primer_orden
+13964,OTH,"North Bend/Coos Bay, OR",OR,OTH,7790,2016-01-03,2026-09-30,Southwest Oregon Regional,43.41709899902344,-124.24600219726562,KOTH,ourairports_iata,America/Los_Angeles,USW00024284,0.46,primer_orden
+14802,SHD,"Staunton, VA",VA,SHD,7691,2018-04-03,2026-09-30,Shenandoah Valley Regional,38.263802,-78.8964,KSHD,ourairports_iata,America/New_York,USC00448062,19.26,cercana
+14534,RIW,"Riverton/Lander, WY",WY,RIW,7610,2020-01-12,2026-09-30,Central Wyoming Regional,43.064201,-108.459999,KRIW,ourairports_iata,America/Denver,USW00024061,1.41,primer_orden
+14288,PUB,"Pueblo, CO",CO,PUB,7557,2017-12-01,2023-01-14,Pueblo Memorial,38.289101,-104.497002,KPUB,ourairports_iata,America/Denver,USW00093058,0.77,primer_orden
+11092,CNY,"Moab, UT",UT,CNY,7427,2018-05-01,2024-01-31,Canyonlands Regional,38.755001,-109.754997,KCNY,ourairports_iata,America/Denver,USW00093075,0.88,primer_orden
+15569,VCT,"Victoria, TX",TX,VCT,7313,2020-11-10,2026-09-30,Victoria Regional,28.85260009765625,-96.91850280761719,KVCT,ourairports_iata,America/Chicago,USW00012912,1.57,primer_orden
+11274,DBQ,"Dubuque, IA",IA,DBQ,7128,2018-01-01,2022-09-06,Dubuque Regional,42.402,-90.709503,KDBQ,ourairports_iata,America/Chicago,USW00094908,0.41,primer_orden
+13121,LWB,"Lewisburg, WV",WV,LWB,6900,2018-04-03,2026-09-30,Greenbrier Valley,37.857914,-80.400438,KLWB,ourairports_iata,America/New_York,USC00465224,0.36,cercana
+11725,FOD,"Fort Dodge, IA",IA,FOD,6844,2021-03-01,2026-09-30,Fort Dodge Regional,42.552624,-94.191237,KFOD,ourairports_iata,America/Chicago,USC00132999,3.53,cercana
+13139,LYH,"Lynchburg, VA",VA,LYH,6842,2018-01-08,2026-09-30,Lynchburg Regional/Preston Glenn Field,37.326698,-79.200401,KLYH,ourairports_iata,America/New_York,USW00013733,0.79,primer_orden
+13211,MCW,"Mason City, IA",IA,MCW,6787,2021-03-01,2026-09-30,Mason City Municipal,43.159801,-93.329716,KMCW,ourairports_iata,America/Chicago,USW00014940,0.67,primer_orden
+10967,CGI,"Cape Girardeau, MO",MO,CGI,6736,2017-12-01,2022-10-17,Cape Girardeau Regional,37.2253,-89.570801,KCGI,ourairports_iata,America/Chicago,USW00003935,0.69,primer_orden
+15582,VEL,"Vernal, UT",UT,VEL,6677,2018-06-26,2024-01-31,Vernal Regional,40.436214,-109.511661,KVEL,ourairports_iata,America/Denver,USW00094030,0.77,primer_orden
+14259,PSM,"Portsmouth, NH",NH,PSM,6551,2018-01-02,2026-09-30,Portsmouth International at Pease,43.0779,-70.823303,KPSM,ourairports_iata,America/New_York,USW00054795,10.73,primer_orden
+15897,WYS,"West Yellowstone, MT",MT,WYS,6496,2016-05-26,2026-09-30,Yellowstone,44.6884,-111.117996,KWYS,ourairports_iata,America/Denver,USS0011E07S,3.86,cercana
+14955,SPN,"Saipan, TT",TT,SPN,6032,2016-10-17,2026-09-30,Francisco C. Ada Saipan International,15.119384,145.728848,PGSN,ourairports_iata,Pacific/Saipan,CQW00041418,0.08,primer_orden
+11315,DIK,"Dickinson, ND",ND,DIK,5982,2020-04-01,2026-09-30,Dickinson - Theodore Roosevelt Regional,46.797533,-102.801905,KDIK,ourairports_iata,America/Denver,USW00024012,0.43,primer_orden
+11415,DRT,"Del Rio, TX",TX,DRT,5632,2018-11-04,2023-04-03,Del Rio International,29.3742008209,-100.927001953,KDRT,ourairports_iata,America/Chicago,USW00022010,0.46,primer_orden
+12244,HVN,"New Haven, CT",CT,HVN,5431,2018-01-01,2021-09-30,Tweed New Haven,41.262869,-72.887694,KHVN,ourairports_iata,America/New_York,USW00014758,0.46,primer_orden
+14120,PIR,"Pierre, SD",SD,PIR,5256,2019-04-03,2026-09-30,Pierre Regional,44.38270187,-100.2860031,KPIR,ourairports_iata,America/Chicago,USW00024025,0.09,primer_orden
+10409,ATY,"Watertown, SD",SD,ATY,5204,2019-04-03,2026-09-30,Watertown Regional,44.91400146,-97.15470123,KATY,ourairports_iata,America/Chicago,USW00014946,1.15,primer_orden
+14303,PUW,"Pullman, WA",WA,PUW,4696,2021-01-01,2022-12-31,Pullman Moscow Regional,46.741601,-117.11163,KPUW,ourairports_iata,America/Los_Angeles,USW00094129,0.41,primer_orden
+14905,SMX,"Santa Maria, CA",CA,SMX,4690,2016-01-01,2026-09-27,Santa Maria Public/Capt. G. Allan Hancock Field,34.898899,-120.457001,KSMX,ourairports_iata,America/Los_Angeles,USW00023273,0.68,primer_orden
+10275,ALW,"Walla Walla, WA",WA,ALW,4519,2021-01-01,2024-09-30,Walla Walla Regional,46.09489822,-118.288002,KALW,ourairports_iata,America/Los_Angeles,USW00024160,0.18,primer_orden
+13832,OGS,"Ogdensburg, NY",NY,OGS,4422,2018-01-03,2022-06-30,Ogdensburg International,44.6819,-75.4655,KOGS,ourairports_iata,America/New_York,CAN06100970,22.96,cercana
+10245,AKN,"King Salmon, AK",AK,AKN,4286,2016-06-05,2026-09-30,King Salmon Airport,58.677845,-156.651965,PAKN,ourairports_iata,America/Anchorage,USW00025503,1.32,primer_orden
+11041,CLD,"Carlsbad, CA",CA,CLD,4283,2025-02-13,2026-09-30,McClellan-Palomar,33.1283,-117.279999,KCRQ,ourairports_iata,America/Los_Angeles,USW00003177,0.38,primer_orden
+12119,HGR,"Hagerstown, MD",MD,HGR,3868,2018-01-01,2026-09-28,Hagerstown Regional-Richard A. Henson Field,39.708771,-77.728014,KHGR,ourairports_iata,America/New_York,USW00093706,0.36,primer_orden
+11336,DLG,"Dillingham, AK",AK,DLG,3760,2016-06-05,2026-09-30,Dillingham Airport,59.04470062,-158.5050049,PADL,ourairports_iata,America/Anchorage,USC00502457,0.89,cercana
+12250,HYA,"Hyannis, MA",MA,HYA,3740,2016-05-12,2026-09-08,Cape Cod Gateway,41.6693,-70.280403,KHYA,ourairports_iata,America/New_York,USW00094720,0.93,primer_orden
+15454,UIN,"Quincy, IL",IL,UIN,3309,2017-12-01,2020-01-07,Quincy Regional-Baldwin Field,39.942699,-91.194603,KUIN,ourairports_iata,America/Chicago,USW00093989,0.64,primer_orden
+10617,BIH,"Bishop, CA",CA,BIH,3074,2021-12-19,2026-09-28,Bishop Airport,37.3731,-118.363998,KBIH,ourairports_iata,America/Los_Angeles,USW00023157,0.5,primer_orden
+11470,EAT,"Wenatchee, WA",WA,EAT,2841,2021-01-01,2022-12-31,Pangborn Memorial,47.398899,-120.207001,KEAT,ourairports_iata,America/Los_Angeles,USW00094239,0.47,primer_orden
+16101,YKM,"Yakima, WA",WA,YKM,2733,2021-01-01,2022-12-31,Yakima Air Terminal/McAllister Field,46.56819916,-120.5439987,KYKM,ourairports_iata,America/Los_Angeles,USW00024243,0.84,primer_orden
+13282,MGW,"Morgantown, WV",WV,MGW,2515,2024-12-13,2026-09-30,Morgantown Municipal Walter L Bill Hart Field,39.643305,-79.917598,KMGW,ourairports_iata,America/New_York,USW00013736,0.76,primer_orden
+15008,STC,"St. Cloud, MN",MN,STC,2494,2018-01-03,2026-09-30,St. Cloud Regional,45.5466,-94.059898,KSTC,ourairports_iata,America/Chicago,USW00014926,0.69,primer_orden
+13388,MMH,"Mammoth Lakes, CA",CA,MMH,2418,2016-01-01,2020-03-31,Mammoth Lakes Airport,37.625381,-118.84306,KMMH,ourairports_iata,America/Los_Angeles,USC00044881,44.12,cercana
+14092,PGV,"Greenville, NC",NC,PGV,2317,2018-04-03,2023-05-04,Pitt Greenville,35.635535,-77.384262,KPGV,ourairports_iata,America/New_York,USC00313638,1.36,cercana
+10165,ADK,"Adak Island, AK",AK,ADK,2242,2016-01-03,2026-09-30,Adak,51.883564,-176.642783,PADK,ourairports_iata,America/Adak,USW00025704,0.5,primer_orden
+14222,PPG,"Pago Pago, TT",TT,PPG,2041,2016-01-01,2026-04-20,Pago Pago International,-14.331,-170.710007,NSTU,ourairports_iata,Pacific/Pago_Pago,AQW00061705,0.39,primer_orden
+16422,GUF,"Gulf Shores, AL",AL,GUF,2034,2025-05-21,2026-09-28,Gulf Shores International Jack Edwards Field,30.290501,-87.671799,KJKA,ourairports_iata,America/Chicago,USW00003855,34.72,primer_orden
+10272,ALS,"Alamosa, CO",CO,ALS,1982,2020-11-01,2022-06-07,San Luis Valley Regional/Bergman Field,37.434898,-105.866997,KALS,ourairports_iata,America/Denver,USW00023061,0.69,primer_orden
+11997,GST,"Gustavus, AK",AK,GST,1904,2016-06-05,2026-08-30,Gustavus Airport,58.4253006,-135.7070007,PAGS,ourairports_iata,America/Juneau,USW00025380,1.08,primer_orden
+15628,VRB,"Vero Beach, FL",FL,VRB,1544,2025-12-11,2026-09-28,Vero Beach Regional,27.6556,-80.417901,KVRB,ourairports_iata,America/New_York,USW00012843,0.37,primer_orden
+14231,PQI,"Presque Isle/Houlton, ME",ME,PQI,1511,2024-09-05,2026-09-30,Presque Isle International,46.688999,-68.0448,KPQI,ourairports_iata,America/New_York,USW00014604,0.75,primer_orden
+12878,LAF,"Lafayette, IN",IN,LAF,1323,2025-08-05,2026-09-30,Purdue University,40.412875,-86.939363,KLAF,ourairports_iata,America/Indiana/Indianapolis,USW00014835,0.69,primer_orden
+15138,TBN,"Fort Leonard Wood, MO",MO,TBN,1262,2021-10-12,2022-10-17,Waynesville-St. Robert Regional Forney Field,37.7416,-92.140701,KTBN,ourairports_iata,America/Chicago,USC00232981,3.2,cercana
+13983,OWB,"Owensboro, KY",KY,OWB,1087,2018-01-01,2023-05-29,Owensboro Daviess County Regional,37.74010086,-87.16680145,KOWB,ourairports_iata,America/Chicago,USW00053803,1.1,primer_orden
+11711,FMN,"Farmington, NM",NM,FMN,1021,2025-05-08,2026-09-30,Four Corners Regional,36.741199,-108.230003,KFMN,ourairports_iata,America/Denver,USW00023090,0.27,primer_orden
+10643,BKG,"Branson, MO",MO,BKG,967,2018-06-13,2022-08-08,Branson Airport,36.532082,-93.200544,KBBG,ourairports_iata,America/Chicago,USW00013971,29.71,primer_orden
+13829,OGD,"Ogden, UT",UT,OGD,919,2018-01-01,2022-04-11,Ogden-Hinckley,41.195899963379,-112.0120010376,KOGD,ourairports_iata,America/Denver,USW00024126,0.45,primer_orden
+10590,IFP,"Bullhead City, AZ",AZ,IFP,729,2017-02-16,2022-09-11,Laughlin/Bullhead International,35.154726,-114.559322,KIFP,ourairports_iata,America/Phoenix,USC00021050,1.73,cercana
+11699,FLO,"Florence, SC",SC,FLO,566,2018-02-15,2022-11-03,Florence Regional,34.18539810180664,-79.7238998413086,KFLO,ourairports_iata,America/New_York,USW00013744,0.69,primer_orden
+10361,ART,"Watertown, NY",NY,ART,540,2018-12-19,2019-05-03,Watertown International,43.991901,-76.021698,KART,ourairports_iata,America/New_York,USW00094790,0.51,primer_orden
+10917,CDB,"Cold Bay, AK",AK,CDB,524,2020-05-16,2021-08-14,Cold Bay Airport,55.207871,-162.725029,PACD,ourairports_iata,America/Nome,USW00025624,1.49,primer_orden
+15497,UST,"St. Augustine, FL",FL,UST,522,2016-01-01,2017-08-12,Northeast Florida Regional,29.9592,-81.339798,KSGJ,ourairports_iata,America/New_York,USC00087826,9.64,cercana
+13032,LNS,"Lancaster, PA",PA,LNS,411,2026-06-02,2026-09-30,Lancaster Airport,40.121700286865234,-76.29609680175781,KLNS,ourairports_iata,America/New_York,USW00054737,0.19,primer_orden
+10562,BFM,"Mobile, AL",AL,BFM,409,2019-05-01,2020-05-30,Mobile International,30.626800537100003,-88.06809997559999,KBFM,ourairports_iata,America/Chicago,USW00013838,1.43,primer_orden
+12320,ILG,"Wilmington, DE",DE,ILG,330,2021-02-11,2022-06-06,New Castle,39.678699,-75.606499,KILG,ourairports_iata,America/New_York,USW00013781,0.48,primer_orden
+12106,HEZ,"Natchez, MS",MS,HEZ,156,2026-07-01,2026-09-30,Hardy-Anders Field Natchez-Adams County,31.614817,-91.297331,KHEZ,ourairports_iata,America/Chicago,USW00003961,1.35,primer_orden
+12365,IPT,"Williamsport, PA",PA,IPT,142,2020-08-18,2020-10-06,Williamsport Regional,41.242126,-76.92245,KIPT,ourairports_iata,America/New_York,USW00014778,0.13,primer_orden
+13543,MWA,"Marion/Herrin, IL",IL,MWA,75,2026-09-09,2026-09-30,Veterans Airport of Southern Illinois,37.751208,-89.016568,KMWA,ourairports_iata,America/Chicago,USW00093810,20.42,primer_orden
+16133,YNG,"Youngstown/Warren, OH",OH,YNG,4,2018-01-01,2018-01-04,Youngstown-Warren Regional,41.26070023,-80.67910004,KYNG,ourairports_iata,America/New_York,USW00014852,0.81,primer_orden
+15235,TKI,"Tokeen, AK",AK,TKI,1,2017-01-06,2017-01-06,Tokeen Airport,55.937099,-133.326996,57A,ourairports_iata,America/Sitka,USW00025367,42.53,primer_orden
+11495,EFD,"Houston, TX",TX,EFD,1,2016-08-14,2016-08-14,Ellington,29.607299804700002,-95.1587982178,KEFD,ourairports_iata,America/Chicago,USW00012918,12.67,primer_orden
+11563,ENV,"Wendover, UT",UT,ENV,1,2016-11-28,2016-11-28,Wendover Airport,40.7187004089,-114.03099823,KENV,ourairports_iata,America/Denver,USW00024193,0.46,primer_orden
+11719,FNL,"Fort Collins/Loveland, CO",CO,FNL,1,2017-11-20,2017-11-20,Northern Colorado Regional,40.44969,-105.011272,KFNL,ourairports_iata,America/Denver,USC00055236,6.46,cercana

@@ -1,0 +1,251 @@
+{
+ "ejecutado_utc": "2026-12-08T18:47:57+00:00",
+ "raw_filas": 69560964,
+ "raw_meses": 129,
+ "raw_vacios_por_columna": {
+  "Tail_Number": 325939,
+  "Flight_Number_Reporting_Airline": 1,
+  "DepTime": 1323357,
+  "DepDelay": 1325698,
+  "DepDelayMinutes": 1325698,
+  "DepDel15": 1325698,
+  "DepartureDelayGroups": 1325698,
+  "TaxiOut": 1354285,
+  "WheelsOff": 1354281,
+  "WheelsOn": 1381935,
+  "TaxiIn": 1381935,
+  "ArrTime": 1381908,
+  "ArrDelay": 1533316,
+  "ArrDelayMinutes": 1533316,
+  "ArrDel15": 1533316,
+  "ArrivalDelayGroups": 1533316,
+  "CancellationCode": 68199643,
+  "DivAirportLandings": 100,
+  "DivReachedDest": 69389312,
+  "DivArrDelay": 69409909,
+  "DivDistance": 69389325,
+  "Div1Airport": 69382013,
+  "CRSElapsedTime": 174,
+  "ActualElapsedTime": 1532967,
+  "AirTime": 1532967,
+  "CarrierDelay": 56420834,
+  "WeatherDelay": 56420834,
+  "NASDelay": 56420834,
+  "SecurityDelay": 56420834,
+  "LateAircraftDelay": 56420834,
+  "FirstDepTime": 69102036,
+  "TotalAddGTime": 69102102,
+  "LongestAddGTime": 69102105
+ },
+ "raw_no_convertibles": {},
+ "raw_duplicados_clave": 4,
+ "raw_cancelado_y_desviado": 13,
+ "raw_duracion_prog_no_positiva": 29,
+ "raw_operados_sin_retraso_llegada": 356,
+ "raw_retraso_mayor_24h": 3559,
+ "raw_sin_hora_local_utc": "la BTS solo publica horas locales hhmm; no hay UTC ni fecha de llegada",
+ "clean_filas": 69560947,
+ "cuarentena_filas": 17,
+ "cuarentena_por_motivo": {
+  "C05 cancelado y desviado a la vez": 13,
+  "duplicado por clave natural": 4
+ },
+ "clean_por_anio": {
+  "2016": 5617658,
+  "2017": 5674605,
+  "2018": 7206194,
+  "2019": 7422037,
+  "2020": 4688354,
+  "2021": 5995397,
+  "2022": 6729125,
+  "2023": 6847899,
+  "2024": 7079061,
+  "2025": 7001619,
+  "2026": 5298998
+ },
+ "clean_estado_vuelo": {
+  "a_tiempo": 54887511,
+  "retrasado": 13140135,
+  "cancelado": 1361307,
+  "desviado": 171638,
+  "sin_dato": 356
+ },
+ "clean_categoria_retraso": {
+  "a_tiempo": 54887511,
+  "leve": 7169356,
+  "moderado": 4206812,
+  "severo": 1763967,
+  "cancelado": 1361307,
+  "desviado": 171638,
+  "sin_dato": 356
+ },
+ "clean_banderas": {
+  "f_duracion_prog_invalida": 29,
+  "f_tiempos_invalidos": 0,
+  "f_sin_retraso_llegada": 356,
+  "f_retraso_extremo": 3559,
+  "f_causas_inconsistentes": 167,
+  "f_cancelado_con_salida": 37956,
+  "f_horario_prog_imposible": 2,
+  "f_llegada_prog_no_coincide": 2830,
+  "f_salida_real_no_coincide": 298
+ },
+ "clean_cobertura_clima_origen_pct": 99.673,
+ "clean_cobertura_clima_destino_pct": 99.673,
+ "clean_puntualidad_global_pct": 80.68,
+ "clean_columnas": 110,
+ "pruebas": [
+  {
+   "id": "T01",
+   "prueba": "Balance de filas: RAW = CLEAN + cuarentena",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T02",
+   "prueba": "flight_id único y no nulo",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T03",
+   "prueba": "Clave natural única (fecha, aerolínea, vuelo, origen, destino, hora programada)",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T04",
+   "prueba": "Claves obligatorias sin nulos (fecha_id, airline_id, origen, destino)",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T05",
+   "prueba": "Integridad: airline_id existe en ref_aerolineas",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T06",
+   "prueba": "Integridad: aeropuertos de origen y destino existen en ref_aeropuertos",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T07",
+   "prueba": "Integridad: fecha_id existe en ref_fechas",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T08",
+   "prueba": "Fechas dentro del periodo 2016-01-01 a 2026-09-30",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T09",
+   "prueba": "estado_vuelo y categoria_retraso sin nulos y en su dominio",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T10",
+   "prueba": "retraso_15 coherente con retraso_llegada_min >= 15",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T11",
+   "prueba": "retraso_total_min no negativo y nulo solo en cancelados/desviados",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T12",
+   "prueba": "Cancelados con código de cancelación",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T13",
+   "prueba": "Llegada programada UTC posterior a la salida programada UTC (o NULL por horario imposible marcado)",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T14",
+   "prueba": "Distancia positiva y duración programada positiva o nula",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T15",
+   "prueba": "Hora local de llegada reconstruida coincide con la BTS (≤ 0.5 % de diferencias)",
+   "registros_que_fallan": 2830,
+   "tolerancia": 347804,
+   "resultado": "PASS",
+   "critica": false
+  },
+  {
+   "id": "T16",
+   "prueba": "Cobertura de clima en el origen ≥ 98 %",
+   "registros_que_fallan": 227241,
+   "tolerancia": 1391218,
+   "resultado": "PASS",
+   "critica": false
+  },
+  {
+   "id": "T17",
+   "prueba": "Ningún mes pierde más del 2 % de sus filas",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T18",
+   "prueba": "Sin duplicados exactos en CLEAN",
+   "registros_que_fallan": 0,
+   "tolerancia": 0,
+   "resultado": "PASS",
+   "critica": true
+  },
+  {
+   "id": "T19",
+   "prueba": "Causas de retraso suman el retraso de llegada en vuelos retrasados (aviso)",
+   "registros_que_fallan": 167,
+   "tolerancia": 69560,
+   "resultado": "PASS",
+   "critica": false
+  }
+ ]
+}

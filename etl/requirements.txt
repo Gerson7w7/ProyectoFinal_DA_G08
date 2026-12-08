@@ -1,0 +1,5 @@
+duckdb>=1.4
+pandas>=2.2
+pyarrow>=17
+timezonefinder>=6.5
+holidays>=0.60

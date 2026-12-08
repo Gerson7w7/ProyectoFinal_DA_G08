@@ -1,0 +1,20 @@
+airline_id,codigo,codigos_historicos,vuelos,primera_fecha,ultima_fecha,nombre,nombre_comercial
+19393,WN,WN,13966662,2016-01-01,2026-09-30,Southwest Airlines Co.,Southwest Airlines Co.
+19790,DL,DL,9810738,2016-01-01,2026-09-30,Delta Air Lines Inc.,Delta Air Lines Inc.
+19805,AA,AA,9501446,2016-01-01,2026-09-30,American Airlines Inc.,American Airlines Inc.
+20304,OO,OO,7914773,2016-01-01,2026-09-30,SkyWest Airlines Inc.,SkyWest Airlines Inc.
+19977,UA,UA,6677320,2016-01-01,2026-09-30,United Air Lines Inc.,United Air Lines Inc.
+20409,B6,B6,2734625,2016-01-01,2026-09-30,JetBlue Airways,JetBlue Airways
+20452,YX,YX,2733069,2018-01-01,2026-09-30,Republic Airline,Republic Airline
+19930,AS,AS,2422152,2016-01-01,2026-09-30,Alaska Airlines Inc.,Alaska Airlines Inc.
+20398,MQ,MQ,2390645,2018-01-01,2026-09-30,Envoy Air,Envoy Air
+20397,OH,OH,2051079,2018-01-01,2026-09-30,PSA Airlines Inc.,PSA Airlines Inc.
+20416,NK,NK,2001594,2016-01-01,2026-05-01,Spirit Air Lines,Spirit Air Lines
+20363,9E,9E,1614704,2018-01-01,2024-12-31,Endeavor Air Inc.,Endeavor Air Inc.
+20436,F9,F9,1587279,2016-01-01,2026-09-30,Frontier Airlines Inc.,Frontier Airlines Inc.
+20366,EV,EV,1220239,2016-01-01,2020-09-30,ExpressJet Airlines LLC d/b/a aha!,ExpressJet Airlines LLC d/b/a aha!
+20368,G4,G4,990899,2018-01-01,2026-09-30,Allegiant Air,Allegiant Air
+20378,YV,YV,853812,2018-01-01,2022-12-31,Mesa Airlines Inc.,Mesa Airlines Inc.
+19690,HA,HA,731737,2016-01-01,2025-12-31,Hawaiian Airlines Inc.,Hawaiian Airlines Inc.
+19687,QX,QX,200419,2021-01-01,2022-12-31,Horizon Air,Horizon Air
+21171,VX,VX,157772,2016-01-01,2018-03-31,Virgin America,Virgin America

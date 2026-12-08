@@ -1,0 +1,6 @@
+10_staging_tipado.sql              stg_vuelos           69560964 cuarentena=0      14.9 s
+20_duplicados.sql                  stg_dedup            69560960 cuarentena=4      124.4 s
+30_validacion.sql                  stg_valid            69560947 cuarentena=17     33.5 s
+40_fechas_zonas_horarias.sql       stg_fechas           69560947 cuarentena=17     28.7 s
+50_derivadas_integracion.sql       vuelos_limpios       69560947 cuarentena=17     523.6 s
+60_publicar.sql                    -                             cuarentena=17     457.8 s

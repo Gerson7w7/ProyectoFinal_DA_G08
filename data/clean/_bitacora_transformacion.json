@@ -1,0 +1,47 @@
+{
+ "ejecutado_utc": "2026-12-08T18:47:56+00:00",
+ "pasos": [
+  {
+   "paso": "10_staging_tipado.sql",
+   "tabla": "stg_vuelos",
+   "filas": 69560964,
+   "cuarentena_acumulada": 0,
+   "segundos": 16.2
+  },
+  {
+   "paso": "20_duplicados.sql",
+   "tabla": "stg_dedup",
+   "filas": 69560960,
+   "cuarentena_acumulada": 4,
+   "segundos": 116.4
+  },
+  {
+   "paso": "30_validacion.sql",
+   "tabla": "stg_valid",
+   "filas": 69560947,
+   "cuarentena_acumulada": 17,
+   "segundos": 36.2
+  },
+  {
+   "paso": "40_fechas_zonas_horarias.sql",
+   "tabla": "stg_fechas",
+   "filas": 69560947,
+   "cuarentena_acumulada": 17,
+   "segundos": 32.0
+  },
+  {
+   "paso": "50_derivadas_integracion.sql",
+   "tabla": "vuelos_limpios",
+   "filas": 69560947,
+   "cuarentena_acumulada": 17,
+   "segundos": 519.4
+  },
+  {
+   "paso": "60_publicar.sql",
+   "tabla": null,
+   "filas": null,
+   "cuarentena_acumulada": 17,
+   "segundos": 434.3
+  }
+ ]
+}
