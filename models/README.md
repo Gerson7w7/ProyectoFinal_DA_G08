@@ -2,8 +2,7 @@
 
 **Proyecto:** Análisis de Desempeño Operativo de Vuelos Comerciales – EE.UU. 2016–2026  
 **Integrante:** Jennifer Rodríguez  
-**Rol:** Data Analyst – Modelado Predictivo (Objetivo 4)
-
+**Rol:** Data Analyst 
 ---
 
 ## Descripción
