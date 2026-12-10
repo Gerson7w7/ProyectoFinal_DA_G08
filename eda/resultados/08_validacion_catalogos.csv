@@ -1,0 +1,11 @@
+catalogo,columna_vuelos,entradas_catalogo,valores_en_vuelos,vuelos_con_codigo,vuelos_sin_correspondencia,entradas_sin_vuelos
+ref_aerolineas,airline_id,19,19,69560947,0,0
+ref_aeropuertos,origin_airport_id,397,396,69560947,0,1
+ref_aeropuertos,destination_airport_id,397,394,69560947,0,3
+ref_fechas,fecha_id,4018,3926,69560947,0,92
+ref_bloques_horarios,bloque_salida,19,19,69560947,0,0
+ref_bloques_horarios,bloque_llegada,19,19,69560947,0,0
+ref_grupos_distancia,grupo_distancia,11,11,69560947,0,0
+ref_grupos_retraso,grupo_retraso_salida,15,15,68235263,0,0
+ref_grupos_retraso,grupo_retraso_llegada,15,15,68027646,0,0
+ref_causas_cancelacion,codigo_cancelacion,4,4,1361307,0,0

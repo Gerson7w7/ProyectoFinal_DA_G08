@@ -1,0 +1,31 @@
+variable,categorias,chi2,v_cramer,disponible_antes_de_salir
+causa_principal_retraso,6,68027601.1,1.0,no
+salida_retrasada_15,3,37523003.4,0.7427,no
+bloque_llegada,19,1613253.9,0.154,sí
+hora_salida_prog,24,1609689.1,0.1538,sí
+bloque_salida,19,1597586.1,0.1532,sí
+regreso_a_puerta,3,1451446.0,0.1461,no
+franja_horaria,4,1363513.1,0.1416,sí
+clima_origen_indice_adverso,10,1181304.8,0.1318,observado (usar como aproximación del pronóstico)
+clima_origen_adverso,3,1090896.3,0.1266,observado (usar como aproximación del pronóstico)
+ruta,9269,838233.7,0.1104,sí
+clima_destino_indice_adverso,10,813681.2,0.1094,observado (usar como aproximación del pronóstico)
+clima_destino_adverso,3,709803.9,0.1021,observado (usar como aproximación del pronóstico)
+clima_origen_tormenta,3,670014.2,0.0992,observado (usar como aproximación del pronóstico)
+clima_destino_tormenta,3,504116.1,0.0861,observado (usar como aproximación del pronóstico)
+anio,11,414672.8,0.0781,sí
+clima_origen_niebla,3,399584.5,0.0766,observado (usar como aproximación del pronóstico)
+aerolinea_codigo,19,379598.0,0.0747,sí
+mes,12,373230.9,0.0741,sí
+origen,395,338714.7,0.0705,sí
+temporada,4,337943.1,0.0705,sí
+clima_destino_niebla,3,332344.2,0.0699,observado (usar como aproximación del pronóstico)
+destino,395,315305.9,0.068,sí
+origen_estado,53,224284.3,0.0574,sí
+destino_estado,53,222286.1,0.0572,sí
+dia_semana,7,106186.3,0.0395,sí
+trimestre,4,97389.2,0.0378,sí
+grupo_distancia,11,57871.5,0.0292,sí
+ventana_festiva,2,4113.1,0.0078,sí
+fin_de_semana,2,27.6,0.0006,sí
+dia_festivo,2,12.8,0.0004,sí

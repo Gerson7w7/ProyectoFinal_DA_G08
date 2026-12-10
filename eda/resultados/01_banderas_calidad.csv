@@ -1,0 +1,11 @@
+bandera,vuelos,pct
+f_duracion_prog_invalida,29,0.0
+f_tiempos_invalidos,0,0.0
+f_sin_retraso_llegada,356,0.0005
+f_retraso_extremo,3559,0.0051
+f_causas_inconsistentes,167,0.0002
+f_cancelado_con_salida,37956,0.0546
+f_horario_prog_imposible,2,0.0
+f_llegada_prog_no_coincide,2830,0.0041
+f_salida_real_no_coincide,298,0.0004
+alguna_bandera,44985,0.0647

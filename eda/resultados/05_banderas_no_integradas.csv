@@ -1,0 +1,9 @@
+condicion,valor,vuelos,pct_retraso_15,pct_cancelados
+calor extremo (≥35 °C),False,64328420,19.12,2.0
+calor extremo (≥35 °C),True,5005286,21.94,1.39
+frío extremo (≤−15 °C),False,68789705,19.24,1.92
+frío extremo (≤−15 °C),True,544001,30.36,5.81
+humo o bruma,False,59853021,19.0,1.89
+humo o bruma,True,9480685,21.37,2.35
+viento fuerte reportado,False,69333055,19.32,1.95
+viento fuerte reportado,True,651,23.75,7.99

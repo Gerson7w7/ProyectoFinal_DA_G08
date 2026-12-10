@@ -1,0 +1,12 @@
+factor,categorias,eta2_pct,epsilon2_pct
+aeropuerto × fecha,1162648.0,10.64,8.98
+fecha (día concreto),3560.0,3.57,3.56
+hora de salida,24.0,2.55,2.55
+índice de clima adverso en origen,10.0,1.77,1.77
+ruta,9140.0,1.28,1.27
+aerolínea,19.0,0.58,0.58
+mes,12.0,0.58,0.58
+aeropuerto de origen,393.0,0.53,0.53
+aeropuerto de destino,393.0,0.48,0.48
+año,10.0,0.22,0.22
+día de la semana,7.0,0.16,0.16

@@ -1,0 +1,20 @@
+aerolinea_codigo,aerolinea,desde,hasta,vuelos,pct_puntualidad,pct_cancelados,pct_desviados,retraso_llegada_medio,retraso_medio_de_retrasados,pct_severo
+9E,Endeavor Air Inc.,2018,2024,1614704,85.95,2.2,0.19,-0.13,77.2,2.26
+HA,Hawaiian Airlines Inc.,2016,2025,731737,85.71,0.86,0.1,3.24,45.7,0.72
+QX,Horizon Air,2021,2022,200419,85.4,1.8,0.16,2.34,50.7,1.14
+DL,Delta Air Lines Inc.,2016,2026,9810738,84.8,1.12,0.21,1.52,69.6,2.07
+YX,Republic Airline,2018,2026,2733068,83.05,3.22,0.23,1.49,68.6,2.32
+OO,SkyWest Airlines Inc.,2016,2026,7914772,82.27,1.75,0.31,5.99,81.0,2.98
+AS,Alaska Airlines Inc.,2016,2026,2422151,81.55,1.46,0.26,1.53,50.1,1.37
+MQ,Envoy Air,2018,2026,2390645,81.23,2.63,0.25,4.33,63.2,2.13
+UA,United Air Lines Inc.,2016,2026,6677320,80.71,1.48,0.27,5.01,71.3,2.89
+YV,Mesa Airlines Inc.,2018,2022,853812,80.68,3.41,0.25,7.98,80.2,3.31
+EV,ExpressJet Airlines LLC d/b/a aha!,2016,2020,1220239,80.35,3.09,0.31,7.4,78.9,3.33
+WN,Southwest Airlines Co.,2016,2026,13966662,79.94,1.99,0.21,4.45,51.7,1.6
+OH,PSA Airlines Inc.,2018,2026,2051079,79.69,3.4,0.27,7.9,77.9,3.37
+AA,American Airlines Inc.,2016,2026,9501446,78.56,2.06,0.27,8.35,75.1,3.04
+NK,Spirit Air Lines,2016,2026,2001594,77.77,2.23,0.18,7.77,69.5,3.17
+G4,Allegiant Air,2018,2026,990899,75.09,2.8,0.29,12.45,77.7,3.79
+VX,Virgin America,2016,2018,157769,74.85,1.35,0.35,8.44,57.9,2.62
+F9,Frontier Airlines Inc.,2016,2026,1587268,73.49,2.11,0.16,12.03,75.9,4.12
+B6,JetBlue Airways,2016,2026,2734625,73.42,2.36,0.33,11.56,75.1,4.41

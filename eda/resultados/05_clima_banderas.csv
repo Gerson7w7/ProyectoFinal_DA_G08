@@ -1,0 +1,13 @@
+condicion,valor,vuelos,pct_retraso_15,pct_cancelados
+destino adverso,False,57835587,17.55,1.52
+destino adverso,True,11497654,28.54,4.14
+niebla en destino,False,46622162,17.41,1.48
+niebla en destino,True,22711079,23.32,2.93
+niebla en origen,False,46620965,17.23,1.45
+niebla en origen,True,22712741,23.7,2.99
+origen adverso,False,57835953,17.12,1.49
+origen adverso,True,11497753,30.72,4.3
+tormenta en destino,False,60801898,18.06,1.77
+tormenta en destino,True,8531343,28.51,3.24
+tormenta en origen,False,60802823,17.87,1.75
+tormenta en origen,True,8530883,29.89,3.41

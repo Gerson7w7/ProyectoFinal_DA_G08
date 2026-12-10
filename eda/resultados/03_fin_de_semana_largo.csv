@@ -1,0 +1,9 @@
+dia_semana,nombre_dia,tipo,vuelos,pct_retraso_15,pct_cancelados
+1,lunes,fin de semana largo,1071441,20.3,2.04
+1,lunes,semana normal,7756924,20.47,1.71
+5,viernes,semana normal,7810122,21.73,1.61
+5,viernes,fin de semana largo,1096422,22.47,1.62
+6,sábado,semana normal,6568240,18.33,1.52
+6,sábado,fin de semana largo,895537,17.35,1.36
+7,domingo,fin de semana largo,978225,17.7,1.85
+7,domingo,semana normal,7583206,21.3,1.78
