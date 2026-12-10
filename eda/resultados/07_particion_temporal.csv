@@ -1,0 +1,4 @@
+particion,vuelos,vuelos_con_objetivo,pct_retraso_15
+1 entrenamiento (2016-2023),50181269,49010458,18.24
+2 validación (2024),7079061,6965247,20.82
+3 prueba (2025-2026),12300617,12051941,22.81

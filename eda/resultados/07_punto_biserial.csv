@@ -1,0 +1,27 @@
+variable,r_punto_biserial,disponible_antes_de_salir
+retraso_salida_min,0.5187,no
+minutos_recuperados_en_vuelo,-0.3437,no
+taxi_salida_min,0.2657,no
+hora_salida_prog,0.1462,sí
+taxi_llegada_min,0.1302,no
+clima_origen_indice_adverso,0.1273,observado (usar como aproximación del pronóstico)
+clima_destino_indice_adverso,0.1075,observado (usar como aproximación del pronóstico)
+clima_origen_precip_mm,0.0912,observado (usar como aproximación del pronóstico)
+duracion_real_min,0.0857,no
+clima_destino_precip_mm,0.0843,observado (usar como aproximación del pronóstico)
+clima_origen_nieve_mm,0.0796,observado (usar como aproximación del pronóstico)
+clima_origen_racha_max_ms,0.0724,observado (usar como aproximación del pronóstico)
+clima_destino_racha_max_ms,0.0678,observado (usar como aproximación del pronóstico)
+clima_destino_nieve_mm,0.0452,observado (usar como aproximación del pronóstico)
+anio,0.0443,sí
+tiempo_aire_min,0.0402,no
+clima_destino_temp_min_c,0.0296,observado (usar como aproximación del pronóstico)
+clima_origen_temp_min_c,0.0263,observado (usar como aproximación del pronóstico)
+duracion_prog_min,0.021,sí
+distancia_millas,0.0196,sí
+grupo_distancia,0.0195,sí
+dia_semana,0.014,sí
+semana_iso,-0.008,sí
+mes,-0.0079,sí
+clima_destino_temp_max_c,0.0059,observado (usar como aproximación del pronóstico)
+clima_origen_temp_max_c,0.0051,observado (usar como aproximación del pronóstico)

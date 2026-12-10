@@ -1,0 +1,16 @@
+airport_id,codigo,nombre,estado,lat,lon,salidas,pct_retrasados,pct_salida_retrasada,pct_cancelados,retraso_salida_medio,taxi_salida_medio
+12758,KOA,Ellison Onizuka Kona International at Keahole,HI,19.738783,-156.045603,156352,12.48,11.54,1.03,3.39,11.75
+12982,LIH,Lihue Airport,HI,21.974393,-159.337146,144992,12.86,11.34,1.21,3.34,10.04
+12173,HNL,Daniel K Inouye International,HI,21.318387,-157.92567,553684,13.55,12.62,0.93,5.1,15.94
+10299,ANC,Ted Stevens Anchorage International,AK,61.179004,-149.992561,195232,13.75,12.48,1.28,3.4,14.6
+11884,GEG,Spokane International,WA,47.6199,-117.533997,162672,14.32,13.42,1.03,5.94,15.29
+10713,BOI,Boise Air Terminal,ID,43.5644,-116.223,219982,14.68,13.21,0.88,6.11,15.23
+14869,SLC,Salt Lake City International,UT,40.78886,-111.979866,1198176,14.72,14.23,0.82,7.09,17.98
+15376,TUS,Tucson International,AZ,32.115004,-110.938053,183805,14.86,14.86,1.29,7.66,14.44
+13830,OGG,Kahului Airport,HI,20.896263,-156.431837,270839,14.98,13.86,1.05,5.3,10.72
+14057,PDX,Portland International,OR,45.588699,-122.598,626516,15.03,14.18,1.21,6.06,14.02
+15370,TUL,Tulsa International,OK,36.197084,-95.886225,166325,15.47,14.63,1.88,7.92,14.6
+14831,SJC,Norman Y. Mineta San Jose International,CA,37.362452,-121.929188,513865,15.65,16.28,1.57,6.48,13.06
+12954,LGB,Long Beach Airport,CA,33.816523,-118.149891,158227,15.8,17.16,1.16,7.33,12.36
+11996,GSP,Greenville-Spartanburg International,SC,34.895699,-82.218903,131492,16.03,15.44,2.23,9.44,15.96
+14683,SAT,San Antonio International,TX,29.533701,-98.469803,383160,16.07,16.43,1.71,8.92,12.53

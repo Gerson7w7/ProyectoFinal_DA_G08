@@ -1,0 +1,8 @@
+modelo,celdas_en_prueba,auc_prueba
+hora,24,0.6292
+hora × mes,286,0.6417
+aerolínea × origen,1700,0.5625
+aerolínea × origen × hora,20658,0.6452
+aerolínea × origen × hora × mes,166932,0.6458
+hora × mes × clima adverso origen (día),1766,0.6641
+aerolínea × origen × hora × clima adverso origen (día),77824,0.6648

@@ -1,0 +1,5 @@
+variable,categorias,dif_max_pp
+anio,11,0.19
+categoria_retraso,7,0.03
+aerolinea_codigo,19,0.33
+temporada,4,0.17

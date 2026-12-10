@@ -1,0 +1,5 @@
+comparacion,dias_a,dias_b,media_a,media_b,diferencia_pp,ic95_inf,ic95_sup,p_welch,p_mann_whitney,d_cohen
+día festivo vs día normal,115,2839,0.18,-0.24,0.43,-1.17,2.02,0.5966,0.9775,0.06
+ventana ±3 días vs día normal,606,2839,1.11,-0.24,1.35,0.74,1.96,0.0,0.0002,0.2
+sábado vs lunes a viernes,509,2542,-1.38,-0.0,-1.38,-1.98,-0.78,0.0,0.0,-0.22
+jueves y viernes vs resto,1016,2544,1.63,-0.65,2.29,1.85,2.72,0.0,0.0,0.37

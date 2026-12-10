@@ -1,0 +1,13 @@
+variables,recomendación,motivo
+hora_salida_prog / franja_horaria / bloque_salida,usar,la asociación más alta entre las variables de calendario
+mes / temporada / semana_iso,usar,estacionalidad de verano y diciembre
+dia_semana / fin_de_semana,usar,efecto pequeño pero estable
+dia_festivo / ventana_festiva,usar con cuidado,efecto pequeño; depende del festivo
+aerolinea_codigo,usar,diferencias de 12 puntos de puntualidad
+origen / destino / ruta,usar con codificación (target encoding o frecuencia),muchas categorías
+distancia_millas / duracion_prog_min / grupo_distancia,usar una de ellas,están muy correlacionadas entre sí
+clima_origen_* / clima_destino_*,usar solo como sustituto del pronóstico,"fuga parcial: es el clima observado de todo el día, incluye horas después de la salida"
+anio,usar con cuidado,hay deriva: los retrasos suben en 2022-2026
+"retraso_salida_min, salida_retrasada_15, taxi_*, tiempos reales, causas, estado_vuelo, categoria_retraso",no usar,se conocen después de la salida (fuga)
+cancelado / desviado,excluir esas filas,retraso_15 es nulo en ellas
+banderas f_*,excluir filas marcadas o dejar como están,"son 44,985 filas (0.06 %)"

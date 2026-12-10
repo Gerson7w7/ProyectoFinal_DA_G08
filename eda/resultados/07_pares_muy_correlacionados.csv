@@ -1,0 +1,5 @@
+var_1,var_2,pearson
+duracion_prog_min,distancia_millas,0.983
+duracion_prog_min,duracion_real_min,0.982
+duracion_real_min,distancia_millas,0.969
+retraso_llegada_min,retraso_salida_min,0.965

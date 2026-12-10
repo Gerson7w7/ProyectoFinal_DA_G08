@@ -1,0 +1,10 @@
+revision,vuelos
+atributos_de_fecha_distintos,0
+zona_horaria_origen_distinta,0
+codigo_origen_distinto_del_catalogo,270242
+codigo_destino_distinto_del_catalogo,270232
+grupo_distancia_no_corresponde,0
+grupo_retraso_llegada_no_corresponde,0
+grupo_retraso_salida_no_corresponde,0
+bloque_salida_no_corresponde_a_la_hora,0
+causa_cancelacion_distinta_del_catalogo,0

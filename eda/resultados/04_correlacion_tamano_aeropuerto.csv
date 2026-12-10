@@ -1,0 +1,3 @@
+relacion,spearman,p_valor,aeropuertos
+salidas vs % retrasados,0.43,9.041140523269948e-06,99
+rodaje de salida medio vs % retrasados,0.424,1.2549960081355257e-05,99

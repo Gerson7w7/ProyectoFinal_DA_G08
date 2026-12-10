@@ -1,0 +1,6 @@
+tipo_aeropuerto,aeropuertos,salidas,pct_de_vuelos,pct_retraso_15,pct_cancelados,taxi_salida_medio
+grande,98,58810396,90.66,20.17,1.63,17.55
+mediano,292,6048387,9.32,18.05,2.0,15.61
+pequeño,3,8978,0.01,27.69,3.69,14.87
+sin dato,1,4831,0.01,13.1,0.89,22.55
+base de hidroaviones,1,1,0.0,,0.0,19.0

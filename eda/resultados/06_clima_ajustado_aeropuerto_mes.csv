@@ -1,0 +1,19 @@
+variable,nivel,vuelos,pct_bruto,pct_esperado_aeropuerto_mes,exceso_pp
+clima adverso en origen,no,53112587.0,17.72,19.48,-1.76
+clima adverso en origen,sí,10314069.0,31.6,22.53,9.07
+índice de clima adverso (4 = 4 o más),0,39587184.0,17.01,19.56,-2.55
+índice de clima adverso (4 = 4 o más),1,16761582.0,21.18,20.04,1.13
+índice de clima adverso (4 = 4 o más),2,5556200.0,31.93,22.07,9.86
+índice de clima adverso (4 = 4 o más),3,1369372.0,39.76,22.46,17.3
+índice de clima adverso (4 = 4 o más),4,152318.0,45.29,22.81,22.48
+precipitación,0 mm,45828871.0,17.48,19.7,-2.22
+precipitación,0-10 mm,12765648.0,24.46,20.5,3.96
+precipitación,10-25 mm,3193522.0,30.33,21.02,9.31
+precipitación,25-50 mm,1205844.0,34.65,21.59,13.06
+precipitación,50 mm o más,322464.0,39.29,21.65,17.64
+precipitación,sin dato,110307.0,23.65,21.79,1.86
+nevada,0 mm,48641737.0,19.65,20.15,-0.5
+nevada,0-50 mm,1081229.0,35.06,21.26,13.8
+nevada,150 mm o más,36162.0,65.15,22.05,43.1
+nevada,50-150 mm,252715.0,52.78,22.12,30.66
+nevada,sin dato,13414813.0,19.22,19.2,0.02

@@ -1,0 +1,7 @@
+revision,casos
+flight_id repetido,0
+"clave natural repetida (fecha, aerolínea, vuelo, origen, destino, hora programada)",0
+"misma fecha, aerolínea, vuelo y ruta con dos horas programadas (grupos)",2
+"fila de origen repetida (archivo_origen, fila_origen)",0
+misma matrícula con dos salidas reales en el mismo minuto UTC (grupos),33
+vuelos dentro de esos grupos,66

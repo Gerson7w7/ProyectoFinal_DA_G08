@@ -1,0 +1,14 @@
+cruce,valor
+vuelos,69560947.0
+con_aerolinea_en_catalogo,100.0
+con_fecha_en_catalogo,100.0
+con_coordenadas_origen_y_destino,100.0
+con_zona_horaria,100.0
+con_clima_origen,99.673
+con_clima_destino,99.673
+con_clima_origen_y_destino,99.348
+con_precipitacion_origen,99.504
+con_nieve_origen,78.651
+con_racha_origen,98.842
+con_estacion_a_menos_de_10_km_origen,99.399
+con_estacion_no_de_primer_orden,0.523

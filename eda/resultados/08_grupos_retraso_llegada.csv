@@ -1,0 +1,16 @@
+grupo_retraso,descripcion_bts,vuelos,pct
+-2,Delay < -15 minutes,16584496,24.38
+-1,Delay between -15 and -1 minutes,26453578,38.89
+0,Delay between 0 and 14 minutes,11849437,17.42
+1,Delay between 15 to 29 minutes,4718295,6.94
+2,Delay between 30 to 44 minutes,2451061,3.6
+3,Delay between 45 to 59 minutes,1502992,2.21
+4,Delay between 60 to 74 minutes,1017390,1.5
+5,Delay between 75 to 89 minutes,729971,1.07
+6,Delay between 90 to 104 minutes,542566,0.8
+7,Delay between 105 to 119 minutes,413893,0.61
+8,Delay between 120 to 134 minutes,322874,0.47
+9,Delay between 135 to 149 minutes,254071,0.37
+10,Delay between 150 to 164 minutes,200806,0.3
+11,Delay between 165 to 179 minutes,160490,0.24
+12,Delay >= 180 minutes,825726,1.21
