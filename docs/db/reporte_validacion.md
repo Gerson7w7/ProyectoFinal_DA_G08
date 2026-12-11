@@ -1,6 +1,6 @@
 # Reporte de validación de la base de datos
 
-Generado por `db/validar.py` el 2026-12-11 05:21 UTC. Filas en `dw.fact_flights`: **31,992,809**.
+Generado por `db/validar.py` el 2026-12-11 05:56 UTC. Filas en `dw.fact_flights`: **51,915,166**.
 
 Resultado: **21 OK · 0 con falla · 0 con advertencia** de 21 pruebas.
 
@@ -36,6 +36,9 @@ Resultado: **21 OK · 0 con falla · 0 con advertencia** de 21 pruebas.
 | 2018 | 7,206,194 | 7,206,194 | sí |
 | 2019 | 7,422,037 | 7,422,037 | sí |
 | 2020 | 4,688,354 | 4,688,354 | sí |
+| 2021 | 5,995,397 | 5,995,397 | sí |
+| 2023 | 6,847,899 | 6,847,899 | sí |
+| 2024 | 7,079,061 | 7,079,061 | sí |
 | 2025 | 7,001,619 | 7,001,619 | sí |
 
 Las advertencias (V13-V19) señalan casos que vienen así de la fuente y que el ETL conservó con banderas `f_*`; no rompen la integridad del modelo.
