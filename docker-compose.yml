@@ -1,0 +1,83 @@
+# Infraestructura de base de datos – Proyecto Final Análisis de Datos, Grupo 8
+#   docker compose up -d                                   → PostgreSQL con el modelo en estrella y dimensiones
+#   docker compose --profile carga run --rm cargador       → carga fact_flights desde el Parquet y valida
+#   docker compose --profile admin up -d pgadmin           → pgAdmin en http://localhost:5050
+# Ver docs/db/manual_instalacion.md
+name: vuelos-g08
+
+services:
+  db:
+    image: postgres:16
+    container_name: vuelos_db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD en el archivo .env}
+      POSTGRES_DB: ${POSTGRES_DB:-vuelos_dw}
+      TZ: UTC
+      PGTZ: UTC
+    # Ajustes para carga masiva y consultas analíticas (pensado para ~8 GB asignados a Docker)
+    command: >
+      postgres
+      -c shared_buffers=1GB
+      -c effective_cache_size=3GB
+      -c maintenance_work_mem=1GB
+      -c work_mem=64MB
+      -c max_wal_size=8GB
+      -c checkpoint_timeout=30min
+      -c max_parallel_workers_per_gather=4
+      -c max_parallel_maintenance_workers=4
+    ports:
+      - "${PG_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+      - ./db/sql:/sql:ro
+      - ./data/clean/ref:/datos/ref:ro
+    shm_size: 1gb
+    healthcheck:
+      # Por TCP: durante la inicialización el servidor temporal solo escucha por socket,
+      # así el cargador no arranca hasta que terminen los scripts de db/init.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+    restart: unless-stopped
+
+  cargador:
+    build: ./db/cargador
+    profiles: ["carga"]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGHOST: db
+      PGPORT: 5432
+      PGUSER: ${POSTGRES_USER:-postgres}
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      PGDATABASE: ${POSTGRES_DB:-vuelos_dw}
+      ANIOS: ${ANIOS:-2016-2026}
+      VUELOS_DIR: /vuelos
+      MARTS_DIR: /proyecto/data/marts
+      DOCS_DIR: /proyecto/docs/db
+    volumes:
+      - ./db:/proyecto/db:ro
+      - ./data/marts:/proyecto/data/marts:ro
+      - ${VUELOS_HOST_DIR:-./data/clean/vuelos_limpios}:/vuelos:ro
+      - ./docs/db:/proyecto/docs/db
+
+  pgadmin:
+    image: dpage/pgadmin4:8
+    profiles: ["admin"]
+    depends_on:
+      - db
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@grupo8.com}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:?Define PGADMIN_PASSWORD en el archivo .env}
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin:/var/lib/pgadmin
+
+volumes:
+  pgdata:
+  pgadmin:

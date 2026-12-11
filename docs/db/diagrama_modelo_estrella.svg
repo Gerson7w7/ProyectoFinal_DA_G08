@@ -1,0 +1,406 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="1386" viewBox="0 0 1520 1386" font-family="Segoe UI, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="40" font-size="22" font-weight="700" fill="#1f2937">Modelo en estrella · PostgreSQL (esquema dw) · Grupo 8</text>
+<text x="40" y="64" font-size="13" fill="#4b5563">Diagrama físico generado desde db/sql/01_esquema.sql y 03_restricciones_indices.sql · fact_flights particionada por año (RANGE fecha_id, 2016-2026)</text>
+<text x="546" y="144.0" font-size="11" fill="#6b7280">N</text>
+<text x="425" y="126.0" font-size="11" fill="#6b7280">1</text>
+<path d="M560,147.0 C490.0,147.0 490.0,129.0 420,129.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="420" cy="129.0" r="3" fill="#475569"/>
+<text x="546" y="162.0" font-size="11" fill="#6b7280">N</text>
+<text x="425" y="506.0" font-size="11" fill="#6b7280">1</text>
+<path d="M560,165.0 C490.0,165.0 490.0,509.0 420,509.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="420" cy="509.0" r="3" fill="#475569"/>
+<text x="965" y="180.0" font-size="11" fill="#6b7280">N</text>
+<text x="1088" y="126.0" font-size="11" fill="#6b7280">1</text>
+<path d="M960,183.0 C1030.0,183.0 1030.0,129.0 1100,129.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="1100" cy="129.0" r="3" fill="#475569"/>
+<text x="965" y="198.0" font-size="11" fill="#6b7280">N</text>
+<text x="1088" y="126.0" font-size="11" fill="#6b7280">1</text>
+<path d="M960,201.0 C1030.0,201.0 1030.0,129.0 1100,129.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="1100" cy="129.0" r="3" fill="#475569"/>
+<text x="546" y="216.0" font-size="11" fill="#6b7280">N</text>
+<text x="425" y="716.0" font-size="11" fill="#6b7280">1</text>
+<path d="M560,219.0 C490.0,219.0 490.0,719.0 420,719.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="420" cy="719.0" r="3" fill="#475569"/>
+<text x="965" y="234.0" font-size="11" fill="#6b7280">N</text>
+<text x="1088" y="506.0" font-size="11" fill="#6b7280">1</text>
+<path d="M960,237.0 C1030.0,237.0 1030.0,509.0 1100,509.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="1100" cy="509.0" r="3" fill="#475569"/>
+<text x="965" y="252.0" font-size="11" fill="#6b7280">N</text>
+<text x="1088" y="506.0" font-size="11" fill="#6b7280">1</text>
+<path d="M960,255.0 C1030.0,255.0 1030.0,509.0 1100,509.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="1100" cy="509.0" r="3" fill="#475569"/>
+<text x="965" y="270.0" font-size="11" fill="#6b7280">N</text>
+<text x="1088" y="616.0" font-size="11" fill="#6b7280">1</text>
+<path d="M960,273.0 C1030.0,273.0 1030.0,619.0 1100,619.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="1100" cy="619.0" r="3" fill="#475569"/>
+<text x="965" y="288.0" font-size="11" fill="#6b7280">N</text>
+<text x="1088" y="616.0" font-size="11" fill="#6b7280">1</text>
+<path d="M960,291.0 C1030.0,291.0 1030.0,619.0 1100,619.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="1100" cy="619.0" r="3" fill="#475569"/>
+<text x="546" y="306.0" font-size="11" fill="#6b7280">N</text>
+<text x="425" y="826.0" font-size="11" fill="#6b7280">1</text>
+<path d="M560,309.0 C490.0,309.0 490.0,829.0 420,829.0" fill="none" stroke="#94a3b8" stroke-width="1.4"/>
+<circle cx="420" cy="829.0" r="3" fill="#475569"/>
+<rect x="560" y="90" width="400" height="1236" rx="6" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.5"/>
+<path d="M560,120 v-24 a6,6 0 0 1 6,-6 h388 a6,6 0 0 1 6,6 v24 z" fill="#1e3a8a"/>
+<text x="570" y="110" font-size="14" font-weight="700" fill="#ffffff">dw.fact_flights</text>
+<text x="950" y="110" font-size="11" fill="#dbeafe" text-anchor="end">HECHOS · 1 fila = 1 vuelo</text>
+<rect x="566" y="123" width="22" height="12" rx="2" fill="#fde68a"/>
+<text x="577" y="133" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">PK</text>
+<text x="594" y="133" font-size="12" fill="#111827" font-weight="600">flight_id</text>
+<text x="950" y="133" font-size="11" fill="#6b7280" text-anchor="end">BIGINT</text>
+<rect x="561" y="138" width="398" height="18" fill="#f8fafc"/>
+<rect x="566" y="141" width="22" height="12" rx="2" fill="#fde68a"/>
+<text x="577" y="151" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">PK</text>
+<text x="594" y="151" font-size="12" fill="#111827" font-weight="600">fecha_id</text>
+<text x="950" y="151" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="566" y="159" width="22" height="12" rx="2" fill="#bfdbfe"/>
+<text x="577" y="169" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">FK</text>
+<text x="594" y="169" font-size="12" fill="#111827" font-weight="600">airline_id</text>
+<text x="950" y="169" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="561" y="174" width="398" height="18" fill="#f8fafc"/>
+<rect x="566" y="177" width="22" height="12" rx="2" fill="#bfdbfe"/>
+<text x="577" y="187" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">FK</text>
+<text x="594" y="187" font-size="12" fill="#111827" font-weight="600">origin_airport_id</text>
+<text x="950" y="187" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="566" y="195" width="22" height="12" rx="2" fill="#bfdbfe"/>
+<text x="577" y="205" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">FK</text>
+<text x="594" y="205" font-size="12" fill="#111827" font-weight="600">destination_airport_id</text>
+<text x="950" y="205" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="561" y="210" width="398" height="18" fill="#f8fafc"/>
+<rect x="566" y="213" width="22" height="12" rx="2" fill="#bfdbfe"/>
+<text x="577" y="223" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">FK</text>
+<text x="594" y="223" font-size="12" fill="#111827" font-weight="600">grupo_distancia</text>
+<text x="950" y="223" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="566" y="231" width="22" height="12" rx="2" fill="#bfdbfe"/>
+<text x="577" y="241" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">FK</text>
+<text x="594" y="241" font-size="12" fill="#111827" font-weight="600">bloque_salida</text>
+<text x="950" y="241" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(9)</text>
+<rect x="561" y="246" width="398" height="18" fill="#f8fafc"/>
+<rect x="566" y="249" width="22" height="12" rx="2" fill="#bfdbfe"/>
+<text x="577" y="259" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">FK</text>
+<text x="594" y="259" font-size="12" fill="#111827" font-weight="600">bloque_llegada</text>
+<text x="950" y="259" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(9)</text>
+<rect x="566" y="267" width="22" height="12" rx="2" fill="#bfdbfe"/>
+<text x="577" y="277" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">FK</text>
+<text x="594" y="277" font-size="12" fill="#111827" font-weight="600">grupo_retraso_salida</text>
+<text x="950" y="277" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="561" y="282" width="398" height="18" fill="#f8fafc"/>
+<rect x="566" y="285" width="22" height="12" rx="2" fill="#bfdbfe"/>
+<text x="577" y="295" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">FK</text>
+<text x="594" y="295" font-size="12" fill="#111827" font-weight="600">grupo_retraso_llegada</text>
+<text x="950" y="295" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="566" y="303" width="22" height="12" rx="2" fill="#bfdbfe"/>
+<text x="577" y="313" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">FK</text>
+<text x="594" y="313" font-size="12" fill="#111827" font-weight="600">codigo_cancelacion</text>
+<text x="950" y="313" font-size="11" fill="#6b7280" text-anchor="end">CHAR(1)</text>
+<rect x="561" y="318" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="331" font-size="12" fill="#111827">numero_vuelo</text>
+<text x="950" y="331" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<text x="594" y="349" font-size="12" fill="#111827">matricula</text>
+<text x="950" y="349" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(10)</text>
+<rect x="561" y="354" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="367" font-size="12" fill="#111827">ruta</text>
+<text x="950" y="367" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(9)</text>
+<text x="594" y="385" font-size="12" fill="#111827">salida_prog_local</text>
+<text x="950" y="385" font-size="11" fill="#6b7280" text-anchor="end">TIMESTAMP</text>
+<rect x="561" y="390" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="403" font-size="12" fill="#111827">salida_real_local</text>
+<text x="950" y="403" font-size="11" fill="#6b7280" text-anchor="end">TIMESTAMP</text>
+<text x="594" y="421" font-size="12" fill="#111827">llegada_prog_local</text>
+<text x="950" y="421" font-size="11" fill="#6b7280" text-anchor="end">TIMESTAMP</text>
+<rect x="561" y="426" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="439" font-size="12" fill="#111827">llegada_real_local</text>
+<text x="950" y="439" font-size="11" fill="#6b7280" text-anchor="end">TIMESTAMP</text>
+<text x="594" y="457" font-size="12" fill="#111827">salida_prog_utc</text>
+<text x="950" y="457" font-size="11" fill="#6b7280" text-anchor="end">TIMESTAMP</text>
+<rect x="561" y="462" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="475" font-size="12" fill="#111827">llegada_prog_utc</text>
+<text x="950" y="475" font-size="11" fill="#6b7280" text-anchor="end">TIMESTAMP</text>
+<text x="594" y="493" font-size="12" fill="#111827">hora_salida_prog</text>
+<text x="950" y="493" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="561" y="498" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="511" font-size="12" fill="#111827">franja_horaria</text>
+<text x="950" y="511" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(10)</text>
+<text x="594" y="529" font-size="12" fill="#111827">distancia_millas</text>
+<text x="950" y="529" font-size="11" fill="#6b7280" text-anchor="end">NUMERIC(7,1)</text>
+<rect x="561" y="534" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="547" font-size="12" fill="#111827">distancia_km</text>
+<text x="950" y="547" font-size="11" fill="#6b7280" text-anchor="end">NUMERIC(8,1)</text>
+<text x="594" y="565" font-size="12" fill="#111827">duracion_prog_min</text>
+<text x="950" y="565" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="561" y="570" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="583" font-size="12" fill="#111827">duracion_real_min</text>
+<text x="950" y="583" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<text x="594" y="601" font-size="12" fill="#111827">tiempo_aire_min</text>
+<text x="950" y="601" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="561" y="606" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="619" font-size="12" fill="#111827">taxi_salida_min</text>
+<text x="950" y="619" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<text x="594" y="637" font-size="12" fill="#111827">taxi_llegada_min</text>
+<text x="950" y="637" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="561" y="642" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="655" font-size="12" fill="#111827">retraso_salida_min</text>
+<text x="950" y="655" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<text x="594" y="673" font-size="12" fill="#111827">retraso_llegada_min</text>
+<text x="950" y="673" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="561" y="678" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="691" font-size="12" fill="#111827">retraso_total_min</text>
+<text x="950" y="691" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<text x="594" y="709" font-size="12" fill="#111827">minutos_recuperados_en_vuelo</text>
+<text x="950" y="709" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="561" y="714" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="727" font-size="12" fill="#111827">retraso_aerolinea_min</text>
+<text x="950" y="727" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<text x="594" y="745" font-size="12" fill="#111827">retraso_clima_min</text>
+<text x="950" y="745" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="561" y="750" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="763" font-size="12" fill="#111827">retraso_nas_min</text>
+<text x="950" y="763" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<text x="594" y="781" font-size="12" fill="#111827">retraso_seguridad_min</text>
+<text x="950" y="781" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="561" y="786" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="799" font-size="12" fill="#111827">retraso_avion_tardio_min</text>
+<text x="950" y="799" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<text x="594" y="817" font-size="12" fill="#111827">aterrizajes_desvio</text>
+<text x="950" y="817" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="561" y="822" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="835" font-size="12" fill="#111827">tiempo_extra_puerta_min</text>
+<text x="950" y="835" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<text x="594" y="853" font-size="12" fill="#111827">salida_retrasada_15</text>
+<text x="950" y="853" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="561" y="858" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="871" font-size="12" fill="#111827">retraso_15</text>
+<text x="950" y="871" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<text x="594" y="889" font-size="12" fill="#111827">cancelado</text>
+<text x="950" y="889" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="561" y="894" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="907" font-size="12" fill="#111827">desviado</text>
+<text x="950" y="907" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<text x="594" y="925" font-size="12" fill="#111827">regreso_a_puerta</text>
+<text x="950" y="925" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="561" y="930" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="943" font-size="12" fill="#111827">estado_vuelo</text>
+<text x="950" y="943" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(10)</text>
+<text x="594" y="961" font-size="12" fill="#111827">categoria_retraso</text>
+<text x="950" y="961" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(10)</text>
+<rect x="561" y="966" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="979" font-size="12" fill="#111827">causa_principal_retraso</text>
+<text x="950" y="979" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(20)</text>
+<text x="594" y="997" font-size="12" fill="#111827">clima_origen_precip_mm</text>
+<text x="950" y="997" font-size="11" fill="#6b7280" text-anchor="end">REAL</text>
+<rect x="561" y="1002" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="1015" font-size="12" fill="#111827">clima_origen_nieve_mm</text>
+<text x="950" y="1015" font-size="11" fill="#6b7280" text-anchor="end">REAL</text>
+<text x="594" y="1033" font-size="12" fill="#111827">clima_origen_temp_max_c</text>
+<text x="950" y="1033" font-size="11" fill="#6b7280" text-anchor="end">REAL</text>
+<rect x="561" y="1038" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="1051" font-size="12" fill="#111827">clima_origen_racha_max_ms</text>
+<text x="950" y="1051" font-size="11" fill="#6b7280" text-anchor="end">REAL</text>
+<text x="594" y="1069" font-size="12" fill="#111827">clima_origen_adverso</text>
+<text x="950" y="1069" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="561" y="1074" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="1087" font-size="12" fill="#111827">clima_origen_indice_adverso</text>
+<text x="950" y="1087" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<text x="594" y="1105" font-size="12" fill="#111827">clima_destino_precip_mm</text>
+<text x="950" y="1105" font-size="11" fill="#6b7280" text-anchor="end">REAL</text>
+<rect x="561" y="1110" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="1123" font-size="12" fill="#111827">clima_destino_nieve_mm</text>
+<text x="950" y="1123" font-size="11" fill="#6b7280" text-anchor="end">REAL</text>
+<text x="594" y="1141" font-size="12" fill="#111827">clima_destino_adverso</text>
+<text x="950" y="1141" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="561" y="1146" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="1159" font-size="12" fill="#111827">clima_destino_indice_adverso</text>
+<text x="950" y="1159" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<text x="594" y="1177" font-size="12" fill="#111827">f_duracion_prog_invalida</text>
+<text x="950" y="1177" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="561" y="1182" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="1195" font-size="12" fill="#111827">f_tiempos_invalidos</text>
+<text x="950" y="1195" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<text x="594" y="1213" font-size="12" fill="#111827">f_sin_retraso_llegada</text>
+<text x="950" y="1213" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="561" y="1218" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="1231" font-size="12" fill="#111827">f_retraso_extremo</text>
+<text x="950" y="1231" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<text x="594" y="1249" font-size="12" fill="#111827">f_causas_inconsistentes</text>
+<text x="950" y="1249" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="561" y="1254" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="1267" font-size="12" fill="#111827">f_cancelado_con_salida</text>
+<text x="950" y="1267" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<text x="594" y="1285" font-size="12" fill="#111827">f_horario_prog_imposible</text>
+<text x="950" y="1285" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="561" y="1290" width="398" height="18" fill="#f8fafc"/>
+<text x="594" y="1303" font-size="12" fill="#111827">f_llegada_prog_no_coincide</text>
+<text x="950" y="1303" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<text x="594" y="1321" font-size="12" fill="#111827">f_salida_real_no_coincide</text>
+<text x="950" y="1321" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="40" y="90" width="380" height="354" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<path d="M40,120 v-24 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v24 z" fill="#0f766e"/>
+<text x="50" y="110" font-size="14" font-weight="700" fill="#ffffff">dw.dim_fecha</text>
+<rect x="46" y="123" width="22" height="12" rx="2" fill="#fde68a"/>
+<text x="57" y="133" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">PK</text>
+<text x="74" y="133" font-size="12" fill="#111827" font-weight="600">fecha_id</text>
+<text x="410" y="133" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="41" y="138" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="151" font-size="12" fill="#111827">fecha</text>
+<text x="410" y="151" font-size="11" fill="#6b7280" text-anchor="end">DATE</text>
+<text x="74" y="169" font-size="12" fill="#111827">anio</text>
+<text x="410" y="169" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="41" y="174" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="187" font-size="12" fill="#111827">trimestre</text>
+<text x="410" y="187" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<text x="74" y="205" font-size="12" fill="#111827">mes</text>
+<text x="410" y="205" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="41" y="210" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="223" font-size="12" fill="#111827">nombre_mes</text>
+<text x="410" y="223" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(12)</text>
+<text x="74" y="241" font-size="12" fill="#111827">anio_mes</text>
+<text x="410" y="241" font-size="11" fill="#6b7280" text-anchor="end">CHAR(7)</text>
+<rect x="41" y="246" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="259" font-size="12" fill="#111827">semana_iso</text>
+<text x="410" y="259" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<text x="74" y="277" font-size="12" fill="#111827">anio_iso</text>
+<text x="410" y="277" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="41" y="282" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="295" font-size="12" fill="#111827">dia_mes</text>
+<text x="410" y="295" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<text x="74" y="313" font-size="12" fill="#111827">dia_semana</text>
+<text x="410" y="313" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="41" y="318" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="331" font-size="12" fill="#111827">nombre_dia</text>
+<text x="410" y="331" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(10)</text>
+<text x="74" y="349" font-size="12" fill="#111827">fin_de_semana</text>
+<text x="410" y="349" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="41" y="354" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="367" font-size="12" fill="#111827">temporada</text>
+<text x="410" y="367" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(10)</text>
+<text x="74" y="385" font-size="12" fill="#111827">dia_festivo</text>
+<text x="410" y="385" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="41" y="390" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="403" font-size="12" fill="#111827">nombre_festivo</text>
+<text x="410" y="403" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<text x="74" y="421" font-size="12" fill="#111827">dias_a_festivo_mas_cercano</text>
+<text x="410" y="421" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="41" y="426" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="439" font-size="12" fill="#111827">ventana_festiva</text>
+<text x="410" y="439" font-size="11" fill="#6b7280" text-anchor="end">BOOLEAN</text>
+<rect x="40" y="470" width="380" height="174" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<path d="M40,500 v-24 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v24 z" fill="#0f766e"/>
+<text x="50" y="490" font-size="14" font-weight="700" fill="#ffffff">dw.dim_airline</text>
+<rect x="46" y="503" width="22" height="12" rx="2" fill="#fde68a"/>
+<text x="57" y="513" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">PK</text>
+<text x="74" y="513" font-size="12" fill="#111827" font-weight="600">airline_id</text>
+<text x="410" y="513" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="41" y="518" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="531" font-size="12" fill="#111827">codigo</text>
+<text x="410" y="531" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(3)</text>
+<text x="74" y="549" font-size="12" fill="#111827">codigos_historicos</text>
+<text x="410" y="549" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="41" y="554" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="567" font-size="12" fill="#111827">total_vuelos</text>
+<text x="410" y="567" font-size="11" fill="#6b7280" text-anchor="end">BIGINT</text>
+<text x="74" y="585" font-size="12" fill="#111827">primera_fecha</text>
+<text x="410" y="585" font-size="11" fill="#6b7280" text-anchor="end">DATE</text>
+<rect x="41" y="590" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="603" font-size="12" fill="#111827">ultima_fecha</text>
+<text x="410" y="603" font-size="11" fill="#6b7280" text-anchor="end">DATE</text>
+<text x="74" y="621" font-size="12" fill="#111827">nombre</text>
+<text x="410" y="621" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="41" y="626" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="639" font-size="12" fill="#111827">nombre_comercial</text>
+<text x="410" y="639" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="40" y="680" width="380" height="66" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<path d="M40,710 v-24 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v24 z" fill="#0f766e"/>
+<text x="50" y="700" font-size="14" font-weight="700" fill="#ffffff">dw.dim_grupo_distancia</text>
+<rect x="46" y="713" width="22" height="12" rx="2" fill="#fde68a"/>
+<text x="57" y="723" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">PK</text>
+<text x="74" y="723" font-size="12" fill="#111827" font-weight="600">grupo_distancia</text>
+<text x="410" y="723" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="41" y="728" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="741" font-size="12" fill="#111827">descripcion_bts</text>
+<text x="410" y="741" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="40" y="790" width="380" height="84" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<path d="M40,820 v-24 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v24 z" fill="#0f766e"/>
+<text x="50" y="810" font-size="14" font-weight="700" fill="#ffffff">dw.dim_causa_cancelacion</text>
+<rect x="46" y="823" width="22" height="12" rx="2" fill="#fde68a"/>
+<text x="57" y="833" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">PK</text>
+<text x="74" y="833" font-size="12" fill="#111827" font-weight="600">codigo_cancelacion</text>
+<text x="410" y="833" font-size="11" fill="#6b7280" text-anchor="end">CHAR(1)</text>
+<rect x="41" y="838" width="378" height="18" fill="#f8fafc"/>
+<text x="74" y="851" font-size="12" fill="#111827">descripcion_bts</text>
+<text x="410" y="851" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<text x="74" y="869" font-size="12" fill="#111827">causa_cancelacion</text>
+<text x="410" y="869" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="1100" y="90" width="380" height="354" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<path d="M1100,120 v-24 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v24 z" fill="#0f766e"/>
+<text x="1110" y="110" font-size="14" font-weight="700" fill="#ffffff">dw.dim_airport</text>
+<rect x="1106" y="123" width="22" height="12" rx="2" fill="#fde68a"/>
+<text x="1117" y="133" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">PK</text>
+<text x="1134" y="133" font-size="12" fill="#111827" font-weight="600">airport_id</text>
+<text x="1470" y="133" font-size="11" fill="#6b7280" text-anchor="end">INTEGER</text>
+<rect x="1101" y="138" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="151" font-size="12" fill="#111827">codigo</text>
+<text x="1470" y="151" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(4)</text>
+<text x="1134" y="169" font-size="12" fill="#111827">ciudad</text>
+<text x="1470" y="169" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="1101" y="174" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="187" font-size="12" fill="#111827">estado</text>
+<text x="1470" y="187" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(3)</text>
+<text x="1134" y="205" font-size="12" fill="#111827">codigos_historicos</text>
+<text x="1470" y="205" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="1101" y="210" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="223" font-size="12" fill="#111827">total_apariciones</text>
+<text x="1470" y="223" font-size="11" fill="#6b7280" text-anchor="end">BIGINT</text>
+<text x="1134" y="241" font-size="12" fill="#111827">primera_fecha</text>
+<text x="1470" y="241" font-size="11" fill="#6b7280" text-anchor="end">DATE</text>
+<rect x="1101" y="246" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="259" font-size="12" fill="#111827">ultima_fecha</text>
+<text x="1470" y="259" font-size="11" fill="#6b7280" text-anchor="end">DATE</text>
+<text x="1134" y="277" font-size="12" fill="#111827">nombre</text>
+<text x="1470" y="277" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="1101" y="282" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="295" font-size="12" fill="#111827">latitud</text>
+<text x="1470" y="295" font-size="11" fill="#6b7280" text-anchor="end">NUMERIC(9,6)</text>
+<text x="1134" y="313" font-size="12" fill="#111827">longitud</text>
+<text x="1470" y="313" font-size="11" fill="#6b7280" text-anchor="end">NUMERIC(9,6)</text>
+<rect x="1101" y="318" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="331" font-size="12" fill="#111827">icao</text>
+<text x="1470" y="331" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<text x="1134" y="349" font-size="12" fill="#111827">fuente_coordenadas</text>
+<text x="1470" y="349" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="1101" y="354" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="367" font-size="12" fill="#111827">zona_horaria</text>
+<text x="1470" y="367" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<text x="1134" y="385" font-size="12" fill="#111827">estacion_ghcn</text>
+<text x="1470" y="385" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(11)</text>
+<rect x="1101" y="390" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="403" font-size="12" fill="#111827">dist_estacion_km</text>
+<text x="1470" y="403" font-size="11" fill="#6b7280" text-anchor="end">NUMERIC(7,2)</text>
+<text x="1134" y="421" font-size="12" fill="#111827">tipo_estacion</text>
+<text x="1470" y="421" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="1101" y="426" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="439" font-size="12" fill="#111827">lat_lon</text>
+<text x="1470" y="439" font-size="11" fill="#6b7280" text-anchor="end">TEXT GEN</text>
+<rect x="1100" y="470" width="380" height="66" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<path d="M1100,500 v-24 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v24 z" fill="#0f766e"/>
+<text x="1110" y="490" font-size="14" font-weight="700" fill="#ffffff">dw.dim_bloque_horario</text>
+<rect x="1106" y="503" width="22" height="12" rx="2" fill="#fde68a"/>
+<text x="1117" y="513" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">PK</text>
+<text x="1134" y="513" font-size="12" fill="#111827" font-weight="600">bloque_horario</text>
+<text x="1470" y="513" font-size="11" fill="#6b7280" text-anchor="end">VARCHAR(9)</text>
+<rect x="1101" y="518" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="531" font-size="12" fill="#111827">descripcion_bts</text>
+<text x="1470" y="531" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="1100" y="580" width="380" height="66" rx="6" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<path d="M1100,610 v-24 a6,6 0 0 1 6,-6 h368 a6,6 0 0 1 6,6 v24 z" fill="#0f766e"/>
+<text x="1110" y="600" font-size="14" font-weight="700" fill="#ffffff">dw.dim_grupo_retraso</text>
+<rect x="1106" y="613" width="22" height="12" rx="2" fill="#fde68a"/>
+<text x="1117" y="623" font-size="9" font-weight="700" fill="#1f2937" text-anchor="middle">PK</text>
+<text x="1134" y="623" font-size="12" fill="#111827" font-weight="600">grupo_retraso</text>
+<text x="1470" y="623" font-size="11" fill="#6b7280" text-anchor="end">SMALLINT</text>
+<rect x="1101" y="628" width="378" height="18" fill="#f8fafc"/>
+<text x="1134" y="641" font-size="12" fill="#111827">descripcion_bts</text>
+<text x="1470" y="641" font-size="11" fill="#6b7280" text-anchor="end">TEXT</text>
+<rect x="40" y="1346" width="22" height="12" rx="2" fill="#fde68a"/><text x="68" y="1356" font-size="12" fill="#374151">Llave primaria</text><rect x="170" y="1346" width="22" height="12" rx="2" fill="#bfdbfe"/><text x="198" y="1356" font-size="12" fill="#374151">Llave foránea</text><text x="300" y="1356" font-size="12" fill="#374151">N ─● 1 : muchos vuelos → una fila de la dimensión · dim_airport, dim_bloque_horario y dim_grupo_retraso son dimensiones de rol (se usan dos veces)</text>
+</svg>
